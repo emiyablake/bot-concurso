@@ -922,6 +922,22 @@
       "vagas": "21 vagas",
       "visto_em": "2026-11-18"
     },
+    "0b855d6ef30a1bda": {
+      "cargos": [
+        "Monitor de Transporte"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "0b855d6ef30a1bda",
+      "inscricao_ate": "2027-01-07",
+      "inscricao_texto": "09/12/2026 a 07/01/2027",
+      "orgao": "Prefeitura de Lavrinhas",
+      "salario_ate": "R$ 4.501,05",
+      "uf": "SÃO PAULO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lavrinhas-sp-abre-processo-seletivo-para-niveis-medio-e-superior",
+      "vagas": "1 vaga",
+      "visto_em": "2026-12-05"
+    },
     "0bd957806c07c10f": {
       "cargos": [
         "Agente Administrativo",
@@ -1837,6 +1853,32 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lobato-pr-abre-processo-seletivo-com-vagas-imediatas-e-cadastro-de-reserva",
       "vagas": "16 vagas",
       "visto_em": "2026-10-15"
+    },
+    "10d6a2ae08ff3bc3": {
+      "cargos": [
+        "Assistente Social da Educação",
+        "Assistente Social do SUAS",
+        "Auxiliar de Serviços Gerais Trabalhador Braçal",
+        "Fiscal Ambiental",
+        "Fiscal Sanitário",
+        "Odontólogo",
+        "Orientador Social",
+        "Pedreiro",
+        "Psicólogo da Saúde",
+        "Psicólogo do SUAS",
+        "Técnico Administrativo"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "10d6a2ae08ff3bc3",
+      "inscricao_ate": "2027-01-04",
+      "inscricao_texto": "04/01/2027",
+      "orgao": "Prefeitura de Imbuia",
+      "salario_ate": "R$ 7.362,28",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362",
+      "vagas": "11 vagas",
+      "visto_em": "2026-12-05"
     },
     "11306e63c7201d5b": {
       "cargos": [
@@ -5052,6 +5094,25 @@
       "url": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-abre-vagas-para-oficiais-temporarios-de-nivel-superior",
       "vagas": "171 vagas",
       "visto_em": "2026-10-15"
+    },
+    "326cbeba802176eb": {
+      "cargos": [
+        "Monitor de Creche",
+        "Professor de PEB II Artes",
+        "Professor de PEB II Inglês",
+        "Professor com Licenciatura em Pedagogia"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "326cbeba802176eb",
+      "inscricao_ate": "2026-12-29",
+      "inscricao_texto": "29/12/2026",
+      "orgao": "Prefeitura de São Bernardino",
+      "salario_ate": "R$ 2.744,98",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-bernardino-sc-abre-processo-seletivo-para-diversos-niveis-com-salarios-ate-2744",
+      "vagas": "4 vagas",
+      "visto_em": "2026-12-05"
     },
     "32da1ffb15d5cec1": {
       "cargos": [
@@ -8480,6 +8541,43 @@
       "vagas": "45 vagas",
       "visto_em": "2026-11-25"
     },
+    "5979830816f9b77b": {
+      "cargos": [
+        "Merendeira",
+        "Motorista",
+        "Operário Braçal",
+        "Sepultador",
+        "Tratorista",
+        "Agente Sanitário (Vigilante Sanitário)",
+        "Auxiliar de Campo/Vetores (Agente de Endemias / Vetores)",
+        "Controlador Escolar",
+        "Educador/Cuidador Infantil",
+        "Educador/Cuidador",
+        "Escriturário",
+        "Inspetor de Alunos",
+        "Monitor de Transporte Escolar",
+        "Operador de Máquinas",
+        "Pedreiro",
+        "Tesoureiro",
+        "Zelador",
+        "Assistente Social",
+        "Controlador Interno",
+        "Diretor de Escola",
+        "Professor PEB I 30h",
+        "Professor PEB II Especialista em Educação Física"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "5979830816f9b77b",
+      "inscricao_ate": "2027-01-04",
+      "inscricao_texto": "07/12/2026 a 04/01/2027",
+      "orgao": "Prefeitura de Pirangi",
+      "salario_ate": "R$ 8.623,83",
+      "uf": "SÃO PAULO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pirangi-sp-abre-concurso-com-22-vagas-e-salarios-de-ate-8623",
+      "vagas": "22 vagas",
+      "visto_em": "2026-12-05"
+    },
     "5a10a28eaef1cd1c": {
       "cargos": [
         "Administrador",
@@ -8568,6 +8666,74 @@
       "url": "https://www.pciconcursos.com.br/noticias/cau-to-abre-concurso-publico-com-salarios-de-ate-9726",
       "vagas": "3 vagas",
       "visto_em": "2026-10-15"
+    },
+    "5b57801a52fbe434": {
+      "cargos": [
+        "Agente Comunitário de Saúde",
+        "Agente de Combate às Endemias",
+        "Agente de Defesa Civil",
+        "Agente de Trânsito",
+        "Fiscal de Posturas",
+        "Guarda Municipal",
+        "Técnico em Enfermagem Diarista",
+        "Técnico em Enfermagem ESF",
+        "Técnico em Enfermagem Plantonista",
+        "Técnico em Imobilização Ortopédica",
+        "Agente de Fiscalização Sanitária",
+        "Técnico em Radiologia",
+        "Professor de Educação Especial",
+        "Professor do 1º ao 5º Ano",
+        "Analista de Compras Públicas",
+        "Analista Processual",
+        "Analista de Sistemas",
+        "Assistente Social",
+        "Auditor de Controle Interno",
+        "Enfermeiro Diarista",
+        "Enfermeiro ESF",
+        "Enfermeiro Plantonista 24x72",
+        "Engenheiro Agrônomo",
+        "Engenheiro Ambiental",
+        "Farmacêutico",
+        "Fisioterapeuta",
+        "Fiscal Sanitário",
+        "Fiscal de Tributos",
+        "Fonoaudiólogo",
+        "Historiador",
+        "Médico ESF",
+        "Médico Clínico-Geral Plantonista",
+        "Médico Gastroenterologista",
+        "Médico Geriatra",
+        "Médico Ginecologista Obstetra",
+        "Médico Neurologista",
+        "Médico Otorrinolaringologista",
+        "Médico Pediatra Diarista",
+        "Médico Pediatra Plantonista",
+        "Médico Psiquiatra",
+        "Médico Trauma-Ortopedista",
+        "Nutricionista",
+        "Pedagogo",
+        "Professor I de Artes",
+        "Professor I de Ciências",
+        "Professor I de Educação Física",
+        "Professor I de Geografia",
+        "Professor I de História",
+        "Professor I de Língua Inglesa",
+        "Professor I de Língua Portuguesa",
+        "Professor I de Matemática",
+        "Psicólogo",
+        "Orientador Educacional"
+      ],
+      "escolaridade": "Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "5b57801a52fbe434",
+      "inscricao_ate": "2026-12-29",
+      "inscricao_texto": "Prorrogado até 29/12/2026",
+      "orgao": "Prefeitura de Italva",
+      "salario_ate": "R$ 12.132,37",
+      "uf": "RIO DE JANEIRO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
+      "vagas": "137 vagas",
+      "visto_em": "2026-12-05"
     },
     "5b61c5535846d7c1": {
       "cargos": [
@@ -14616,6 +14782,65 @@
       "vagas": "10 vagas",
       "visto_em": "2026-11-06"
     },
+    "94c4ec8f5f4241d5": {
+      "cargos": [
+        "Professor de Educação Básica Nível II",
+        "Professor de Língua Portuguesa",
+        "Professor de Matemática",
+        "Professor de Ciências",
+        "Professor de Geografia",
+        "Professor de História",
+        "Professor de Educação Física",
+        "Professor de Educação Básica Nível I",
+        "Auxiliar de Creche",
+        "Auxiliar de Cozinha",
+        "Auxiliar de Serviços Gerais",
+        "Merendeira",
+        "Agente de Serviços de Esgoto",
+        "Auxiliar de Encanador",
+        "Encanador",
+        "Gari",
+        "Jardineiro",
+        "Operador de Máquina Pesada",
+        "Eletricista Predial",
+        "Fiscal de Consumo",
+        "Motorista",
+        "Auxiliar de Laboratório",
+        "Técnico Administrativo",
+        "Fiscal Tributário Municipal",
+        "Fiscal de Obras e Postura",
+        "Fiscal Sanitário",
+        "Técnico em Informática",
+        "Técnico em Enfermagem",
+        "Técnico em Contabilidade",
+        "Técnico em Radiologia",
+        "Assistente Social",
+        "Auditor Público Interno",
+        "Enfermeiro",
+        "Engenheiro Civil",
+        "Farmacêutico",
+        "Fonoaudiólogo",
+        "Procurador Jurídico",
+        "Psicólogo",
+        "Químico",
+        "Fisioterapeuta",
+        "Terapeuta Ocupacional",
+        "Analista de Sistemas",
+        "Analista Fiscal de Tributos Municipal",
+        "Médico Veterinário"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "94c4ec8f5f4241d5",
+      "inscricao_ate": "2027-01-20",
+      "inscricao_texto": "10/12/2026 a 20/01/2027",
+      "orgao": "Prefeitura de Guiratinga",
+      "salario_ate": "R$ 9.578,01",
+      "uf": "MATO GROSSO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
+      "vagas": "45 vagas",
+      "visto_em": "2026-12-05"
+    },
     "94c7f3080cd58f6f": {
       "cargos": [
         "Enfermeiro Atenção Primária",
@@ -17975,6 +18200,41 @@
       "vagas": "154 vagas",
       "visto_em": "2026-11-30"
     },
+    "b81bcce455b9745b": {
+      "cargos": [
+        "Auxiliar de Enfermagem",
+        "Agente Municipal de Obras e Posturas",
+        "Educador Social",
+        "Técnico em Edificações",
+        "Técnico em Informática",
+        "Designer Gráfico",
+        "Fisioterapeuta",
+        "Fonoaudiólogo",
+        "Médico Psiquiatra",
+        "Nutricionista",
+        "Técnico Operador de Audiovisual",
+        "Auxiliar Operacional",
+        "Cuidador I",
+        "Assistente Administrativo",
+        "Pedagogo",
+        "Pedagogo da Educação Especial",
+        "Procurador",
+        "Agente Comunitário de Saúde, UBS Perneta",
+        "Médico da Família, 20 horas semanais",
+        "Médico da Família, 40 horas semanais"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "b81bcce455b9745b",
+      "inscricao_ate": "2027-01-07",
+      "inscricao_texto": "07/12/2026 a 07/01/2027",
+      "orgao": "Prefeitura do Município de Pinhais",
+      "salario_ate": "R$ 21.415,26",
+      "uf": "PARANÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinhais-pr-abre-tres-novos-concursos-publicos-com-salarios-iniciais-de-ate-21-mil",
+      "vagas": "47 vagas",
+      "visto_em": "2026-12-05"
+    },
     "b8e04cd023c52023": {
       "cargos": [
         "Inspetor de Alunos",
@@ -18611,6 +18871,22 @@
       "url": "https://www.pciconcursos.com.br/noticias/camara-de-quatro-barras-pr-reabre-inscricoes-para-concurso-publico",
       "vagas": "17 vagas",
       "visto_em": "2026-11-05"
+    },
+    "bc78094b67722131": {
+      "cargos": [
+        "Orientador Social"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "bc78094b67722131",
+      "inscricao_ate": "2027-01-04",
+      "inscricao_texto": "04/01/2027",
+      "orgao": "Prefeitura de Anchieta",
+      "salario_ate": "R$ 2.557,02",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anchieta-sc-abre-processo-seletivo-para-diversos-cargos-e-cadastro-reserva",
+      "vagas": "Vagas",
+      "visto_em": "2026-12-05"
     },
     "bc9d4aeadd307bf9": {
       "cargos": [
@@ -20600,6 +20876,27 @@
       "vagas": "11 vagas",
       "visto_em": "2026-10-15"
     },
+    "d455b10ebb29bef9": {
+      "cargos": [
+        "Assistente Social",
+        "Farmacêutico",
+        "Psicólogo",
+        "Pedagogo",
+        "Orientador Social",
+        "Técnico de Enfermagem"
+      ],
+      "escolaridade": "Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "d455b10ebb29bef9",
+      "inscricao_ate": "2026-12-28",
+      "inscricao_texto": "10 a 28/12/2026",
+      "orgao": "Prefeitura de Abatiá",
+      "salario_ate": "R$ 4.689,33",
+      "uf": "PARANÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-abatia-pr-abre-selecao-com-9-vagas-e-salarios-de-ate-4689",
+      "vagas": "9 vagas",
+      "visto_em": "2026-12-05"
+    },
     "d5b718acd079e82a": {
       "cargos": [
         "Auxiliar de Serviços e Obras Públicas",
@@ -20873,6 +21170,45 @@
       "url": "https://www.pciconcursos.com.br/noticias/cra-am-abre-concurso-publico-com-salarios-de-ate-3683-em-manaus",
       "vagas": "10 vagas",
       "visto_em": "2026-10-15"
+    },
+    "d812a4dbdcea724f": {
+      "cargos": [
+        "Arquivista",
+        "Educador Físico em Programas Sociais",
+        "Engenheiro de Segurança no Trabalho",
+        "Farmacêutico Bioquímico",
+        "Fisioterapeuta",
+        "Fonoaudiólogo",
+        "Historiador",
+        "Museólogo",
+        "Nutricionista",
+        "Psicólogo",
+        "Psicopedagogo",
+        "Terapeuta Ocupacional",
+        "Agente Administrativo",
+        "Cuidador Feminino",
+        "Cuidador Masculino",
+        "Cuidador Social de Criança e Adolescente Masculino",
+        "Cuidador Social de Criança e Adolescente Feminino",
+        "Topógrafo",
+        "Mecânico de Manutenção de Veículos",
+        "Carpinteiro",
+        "Operador de Máquinas Pesadas",
+        "Vigia",
+        "Ajudante de Serviços Gerais Masculino",
+        "Calceteiro"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "d812a4dbdcea724f",
+      "inscricao_ate": "2027-01-14",
+      "inscricao_texto": "07/12/2026 a 14/01/2027",
+      "orgao": "Prefeitura de Lages",
+      "salario_ate": "R$ 21.487,18",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487",
+      "vagas": "44 vagas",
+      "visto_em": "2026-12-05"
     },
     "d880d3671bf327ca": {
       "cargos": [
@@ -25573,6 +25909,6 @@
       "visto_em": "2026-11-16"
     }
   },
-  "total": 739,
+  "total": 749,
   "versao": 1
 }
