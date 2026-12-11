@@ -930,6 +930,26 @@
       "vagas": "63 vagas",
       "visto_em": "2026-10-22"
     },
+    "09906908429ab3de": {
+      "cargos": [
+        "Assistente Social",
+        "Mãe Social",
+        "Motorista",
+        "Operador de Máquinas",
+        "Encarregado de Serviços Gerais"
+      ],
+      "escolaridade": "Fundamental / Superior",
+      "fonte": "pci",
+      "id_unico": "09906908429ab3de",
+      "inscricao_ate": "2026-12-20",
+      "inscricao_texto": "20/12/2026",
+      "orgao": "Prefeitura de São João do Caiuá",
+      "salario_ate": "R$ 4.154,08",
+      "uf": "PARANÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-caiua-pr-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva",
+      "vagas": "12 vagas",
+      "visto_em": "2026-12-11"
+    },
     "09e0a8e1adc89a72": {
       "cargos": [
         "Técnico Legislativo",
@@ -7742,6 +7762,28 @@
       "vagas": "76 vagas",
       "visto_em": "2026-11-11"
     },
+    "484a57bc7ee2dc7d": {
+      "cargos": [
+        "Fisioterapeuta",
+        "Médico Geriatra",
+        "Médico Pediatra",
+        "Nutricionista",
+        "Profissional de Educação Física",
+        "Psicólogo",
+        "Terapeuta Ocupacional"
+      ],
+      "escolaridade": "Superior",
+      "fonte": "pci",
+      "id_unico": "484a57bc7ee2dc7d",
+      "inscricao_ate": "2026-12-21",
+      "inscricao_texto": "21/12/2026",
+      "orgao": "Prefeitura de Triunfo",
+      "salario_ate": "R$ 3.500,00",
+      "uf": "PERNAMBUCO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-triunfo-pe-abre-selecao-com-11-vagas-de-nivel-superior-na-saude",
+      "vagas": "11 vagas",
+      "visto_em": "2026-12-11"
+    },
     "485be2d1c2077480": {
       "cargos": [
         "Agente de Limpeza Urbana (Roçador)",
@@ -8224,6 +8266,26 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-olimpio-noronha-mg-abre-processo-seletivo-para-profissionais-de-nivel-superior",
       "vagas": "4 vagas",
       "visto_em": "2026-10-21"
+    },
+    "4d289e8a33cce0f9": {
+      "cargos": [
+        "Controlador Interno",
+        "Assistente Legislativo",
+        "Secretária Legislativa",
+        "Técnico Legislativo",
+        "Auxiliar Legislativo"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "4d289e8a33cce0f9",
+      "inscricao_ate": "2026-12-28",
+      "inscricao_texto": "28/12/2026",
+      "orgao": "Câmara de Senhora de Oliveira",
+      "salario_ate": "R$ 3.500,00",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/camara-de-senhora-de-oliveira-mg-abre-concurso-para-diversos-cargos",
+      "vagas": "5 vagas",
+      "visto_em": "2026-12-11"
     },
     "4da5afccc5b70675": {
       "cargos": [
@@ -11425,6 +11487,46 @@
       "vagas": "10 vagas",
       "visto_em": "2026-10-15"
     },
+    "69f9127de8445251": {
+      "cargos": [
+        "Assistente Administrativo",
+        "Assistente Social",
+        "Auxiliar da Educação Infantil",
+        "Auxiliar de Serviços Gerais",
+        "Auxiliar de Transporte Escolar",
+        "Brailista (Transcritor do Sistema Braille)",
+        "Condutor de Transporte Escolar",
+        "Intérprete de Libras",
+        "Merendeiro(a)",
+        "Nutricionista",
+        "Porteiro",
+        "Professor da Educação Infantil e Creche",
+        "Professor da Sala de Atendimento Educacional Especializado",
+        "Professor de Ciências",
+        "Professor de Educação Física",
+        "Professor de Geografia",
+        "Professor de História",
+        "Professor de Inglês",
+        "Professor de Língua Portuguesa",
+        "Professor de Matemática",
+        "Professor de Tecnologia e Cidadania",
+        "Professor dos Anos Iniciais do Ensino Fundamental",
+        "Profissional de Apoio Escolar",
+        "Psicólogo(a)",
+        "Psicopedagogo(a)"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "69f9127de8445251",
+      "inscricao_ate": "2026-12-18",
+      "inscricao_texto": "Prorrogado até 18/12/2026",
+      "orgao": "SEDUCE - Taquaritinga do Norte",
+      "salario_ate": "R$ 1.987,97",
+      "uf": "PERNAMBUCO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taquaritinga-do-norte-pe-prorroga-inscricoes-de-selecao-com-218-vagas-e-cadastro-reserva",
+      "vagas": "218 vagas",
+      "visto_em": "2026-12-11"
+    },
     "6a2d578507419ce3": {
       "cargos": [
         "Assistente Social (Núcleo de Apoio à Saúde da Família, NASF)",
@@ -11833,6 +11935,30 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-comodoro-mt-abre-novos-editais-de-concurso-e-processo-seletivo",
       "vagas": "219 vagas",
       "visto_em": "2026-10-15"
+    },
+    "6de0e28ca7d07d35": {
+      "cargos": [
+        "Ajudante",
+        "Auxiliar em Saneamento",
+        "Eletricista",
+        "Encanador",
+        "Fiscal",
+        "Operador de Pequeno Sistema",
+        "Operador de Estação de Tratamento de Água",
+        "Operador de Estação de Tratamento de Esgoto",
+        "Técnico em Contabilidade"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico",
+      "fonte": "pci",
+      "id_unico": "6de0e28ca7d07d35",
+      "inscricao_ate": "2027-01-08",
+      "inscricao_texto": "21/12/2026 a 08/01/2027",
+      "orgao": "SAAE - Serviço Autônomo de Água e Esgoto de João Neiva",
+      "salario_ate": "R$ 2.296,12",
+      "uf": "ESPÍRITO SANTO",
+      "url": "https://www.pciconcursos.com.br/noticias/saae-de-joao-neiva-es-abre-processo-seletivo-com-11-vagas-e-cadastro-reserva",
+      "vagas": "11 vagas",
+      "visto_em": "2026-12-11"
     },
     "6def250ad6b93c4c": {
       "cargos": [
@@ -13898,6 +14024,46 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-ubirata-mt-abre-selecao-com-vagas-e-cadastro-de-reserva-em-diversos-cargos",
       "vagas": "66 vagas",
       "visto_em": "2026-11-12"
+    },
+    "7d89222ec6a6767a": {
+      "cargos": [
+        "Pedagogia",
+        "Direito",
+        "Enfermagem",
+        "Administração, Boa Vista",
+        "Agronomia, Boa Vista",
+        "Ciência da Computação, Boa Vista",
+        "Ciências Biológicas, Boa Vista",
+        "Ciências Contábeis, Boa Vista",
+        "Ciências Sociais com Habilitação em Sociologia, Boa Vista",
+        "Educação Física, Boa Vista",
+        "Engenharia Florestal, Boa Vista",
+        "Filosofia, Boa Vista",
+        "Física, Boa Vista",
+        "Geografia, Boa Vista",
+        "Gestão de Agronegócios, Boa Vista",
+        "História, Boa Vista",
+        "Letras, Boa Vista",
+        "Matemática, Boa Vista",
+        "Pedagogia, Boa Vista",
+        "Pedagogia, Rorainópolis",
+        "Química, Boa Vista",
+        "Segurança Pública, Boa Vista",
+        "Serviço Social, Boa Vista",
+        "Turismo, Boa Vista",
+        "Medicina Veterinária, Rorainópolis"
+      ],
+      "escolaridade": "Não informada",
+      "fonte": "pci",
+      "id_unico": "7d89222ec6a6767a",
+      "inscricao_ate": "2026-12-21",
+      "inscricao_texto": "21/12/2026",
+      "orgao": "UERR - Universidade Estadual de Roraima",
+      "salario_ate": null,
+      "uf": "RORAIMA",
+      "url": "https://www.pciconcursos.com.br/noticias/uerr-rr-abre-selecao-para-500-vagas-em-cursos-de-graduacao",
+      "vagas": "500 vagas",
+      "visto_em": "2026-12-11"
     },
     "7de19f26b8dd4838": {
       "cargos": [
@@ -19564,6 +19730,29 @@
       "vagas": "22 vagas",
       "visto_em": "2026-10-15"
     },
+    "b403fa732e317c9b": {
+      "cargos": [
+        "Agente Administrativo",
+        "Cuidador de Creche",
+        "Professor de Educação Básica PEB 1",
+        "Agente de Apoio à Inclusão Escolar",
+        "Fiscal Municipal de Tributos",
+        "Motorista",
+        "Operador de Máquina Pesada",
+        "Agente de Serviços Gerais"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "b403fa732e317c9b",
+      "inscricao_ate": "2026-12-28",
+      "inscricao_texto": "28/12/2026",
+      "orgao": "Prefeitura de Nova Resende",
+      "salario_ate": "R$ 3.847,96",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-resende-mg-abre-selecao-com-42-vagas-e-salarios-de-ate-3847",
+      "vagas": "42 vagas",
+      "visto_em": "2026-12-11"
+    },
     "b4adbf8a8c92d75a": {
       "cargos": [
         "Agente de Trânsito",
@@ -19682,6 +19871,27 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-braunas-mg-abre-processo-seletivo-com-salarios-de-ate-22090",
       "vagas": "59 vagas",
       "visto_em": "2026-10-20"
+    },
+    "b4fbd7c789b1a327": {
+      "cargos": [
+        "Auxiliares de Serviços Gerais",
+        "Agentes de Portaria",
+        "Auxiliar Administrativo",
+        "Advogado (Procurador)",
+        "Contador",
+        "Controlador"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "b4fbd7c789b1a327",
+      "inscricao_ate": "2027-01-04",
+      "inscricao_texto": "04/01/2027",
+      "orgao": "Câmara de Itaipava do Grajaú",
+      "salario_ate": "R$ 5.495,80",
+      "uf": "MARANHÃO",
+      "url": "https://www.pciconcursos.com.br/noticias/camara-de-itaipava-do-grajau-ma-anuncia-concurso-com-salarios-de-ate-5495",
+      "vagas": "7 vagas",
+      "visto_em": "2026-12-11"
     },
     "b534d0bb2b468d9c": {
       "cargos": [
@@ -25982,6 +26192,52 @@
       "vagas": "65 vagas",
       "visto_em": "2026-11-09"
     },
+    "ed3bb2935b1446da": {
+      "cargos": [
+        "Analista Contábil",
+        "Analista Jurídico",
+        "Cirurgião Dentista Endodontista",
+        "Cirurgião Dentista Bucomaxilofacial",
+        "Enfermeiro do Trabalho",
+        "Farmacêutico",
+        "Fisioterapeuta",
+        "Musicoterapeuta",
+        "Terapeuta Ocupacional",
+        "Engenheiro de Segurança do Trabalho",
+        "Médico Cirurgião Vascular com Especialidade em Ecodoppler",
+        "Médico Emergencista",
+        "Médico Endocrinologista",
+        "Médico Especialista em Endoscopia Digestiva",
+        "Médico Gastroenterologista",
+        "Médico Geriatra",
+        "Médico Ginecologista e Obstetra",
+        "Médico Ortopedista Traumatologista",
+        "Médico Pediatra",
+        "Médico Proctologista / Coloproctologista",
+        "Médico Radiologista",
+        "Médico para atuação em Diagnóstico por Imagem com ênfase em Ultrassonografia Geral",
+        "Médico para atuação em Ultrassonografia em Ginecologia e Obstetrícia",
+        "Assistente Administrativo (180h a 200h)",
+        "Auxiliar de Manutenção Predial",
+        "Eletricista",
+        "Técnico de Enfermagem do Trabalho",
+        "Técnico de Segurança do Trabalho",
+        "Técnico de Enfermagem Instrumentador Cirúrgico",
+        "Técnico em Eletrotécnica",
+        "Técnico em Radiologia"
+      ],
+      "escolaridade": "Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "ed3bb2935b1446da",
+      "inscricao_ate": "2027-01-04",
+      "inscricao_texto": "04/01/2027",
+      "orgao": "FEAS - Fundação Estatal de Atenção à Saúde",
+      "salario_ate": "R$ 11.788,93",
+      "uf": "PARANÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/feas-de-curitiba-pr-abre-dois-processos-seletivos-com-31-vagas-e-cadastro-reserva",
+      "vagas": "31 vagas",
+      "visto_em": "2026-12-11"
+    },
     "ed3e4da723af8c02": {
       "cargos": [
         "Pedreiro"
@@ -27064,6 +27320,22 @@
       "url": "https://www.pciconcursos.com.br/noticias/municipio-de-fraiburgo-sc-abre-processo-seletivo-com-salarios-de-ate-5146",
       "vagas": "20 vagas",
       "visto_em": "2026-10-15"
+    },
+    "f745f47cd769ea83": {
+      "cargos": [
+        "Educador(a) Social/Visitador Serviço no Domicílio / CRAS"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "f745f47cd769ea83",
+      "inscricao_ate": "2027-01-03",
+      "inscricao_texto": "14/12/2026 a 03/01/2027",
+      "orgao": "Prefeitura de Irapuã",
+      "salario_ate": "R$ 2.299,00",
+      "uf": "SÃO PAULO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-irapua-sp-abre-processo-seletivo-com-vagas-para-diversas-areas-e-cadastro-reserva",
+      "vagas": "2 vagas",
+      "visto_em": "2026-12-11"
     },
     "f80765e27d86c1fa": {
       "cargos": [
@@ -28172,6 +28444,6 @@
       "visto_em": "2026-11-16"
     }
   },
-  "total": 817,
+  "total": 827,
   "versao": 1
 }
