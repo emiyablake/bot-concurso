@@ -193,6 +193,28 @@
       "vagas": "37 vagas",
       "visto_em": "2026-11-14"
     },
+    "0363e1ba7b2b0a8b": {
+      "cargos": [
+        "Fiscal Ambiental",
+        "Biólogo",
+        "Engenheiro Ambiental",
+        "Engenheiro Florestal",
+        "Engenheiro Civil",
+        "Engenheiro Sanitarista",
+        "Engenheiro Agrônomo"
+      ],
+      "escolaridade": "Superior",
+      "fonte": "pci",
+      "id_unico": "0363e1ba7b2b0a8b",
+      "inscricao_ate": "2027-01-27",
+      "inscricao_texto": "28/12/2026 a 27/01/2027",
+      "orgao": "FAMAT - Fundação do Meio Ambiente de Tijucas",
+      "salario_ate": "R$ 2.786,65",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/famat-sc-abre-concurso-publico-e-processo-seletivo-para-profissionais-de-nivel-superior-com-iniciais-de-2786",
+      "vagas": "7 vagas",
+      "visto_em": "2026-12-19"
+    },
     "03d37cbb23e21b0c": {
       "cargos": [
         "Assistente Administrativo",
@@ -1382,6 +1404,64 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-trinta-sc-abre-processos-seletivos-com-salarios-de-ate-7221",
       "vagas": "2 vagas",
       "visto_em": "2026-11-23"
+    },
+    "0ca3178d140096cb": {
+      "cargos": [
+        "Agente de Manutenção",
+        "Assistente Administrativo",
+        "Auxiliar Administrativo",
+        "Auxiliar de Serviços Gerais",
+        "Coletor(a) de Lixo",
+        "Coveiro(a)",
+        "Engenheiro(a) Ambiental 40h",
+        "Engenheiro(a) Civil 40h",
+        "Inseminador",
+        "Motorista de Caminhão (Caçamba)",
+        "Motorista de Ônibus (Secretaria de Esporte)",
+        "Operador(a) de Trator",
+        "Operador(a) de Trator Pesado/Retroescavadeira",
+        "Recepcionista",
+        "Servente de Limpeza e Manutenção",
+        "Vigia",
+        "Auxiliar de Sala 20h",
+        "Auxiliar de Sala 40h",
+        "Merendeiro(a)",
+        "Nutricionista",
+        "Coordenador(a) Pedagógico(a)",
+        "Professor(a) de Educação Especial 20h",
+        "Professor(a) de Educação Especial 40h",
+        "Professor(a) de Arte 30h",
+        "Professor(a) de Arte 40h",
+        "Professor(a) de Inglês",
+        "Professor(a) de Educação Física 20h",
+        "Professor(a) de Educação Física 40h",
+        "Professor(a) I 20h",
+        "Professor(a) I 40h",
+        "Psicólogo(a)",
+        "Auxiliar Educacional e Monitoramento",
+        "Motorista de Ônibus",
+        "Farmacêutico(a)",
+        "Fonoaudiólogo(a)",
+        "Médico(a) Clínico Geral",
+        "Médico(a) Ginecologista",
+        "Médico(a) Pediatra",
+        "Motorista de Automóvel",
+        "Motorista de Ônibus (TFD)",
+        "Motorista de Ambulância",
+        "Técnico(a) em Saúde Bucal",
+        "Técnico(a) em Enfermagem"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "0ca3178d140096cb",
+      "inscricao_ate": "2027-01-20",
+      "inscricao_texto": "20/01/2027",
+      "orgao": "Prefeitura de São João do Itaperiú",
+      "salario_ate": "R$ 18.749,08",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-itaperiu-sc-abre-processo-seletivo-com-161-vagas-e-cadastro-de-reserva",
+      "vagas": "161 vagas",
+      "visto_em": "2026-12-19"
     },
     "0cb784d3dd89ea52": {
       "cargos": [
@@ -3335,6 +3415,26 @@
       "url": "https://www.pciconcursos.com.br/noticias/camara-de-banabuiu-ce-abre-concurso-publico-para-diversos-niveis-de-escolaridade",
       "vagas": "7 vagas",
       "visto_em": "2026-11-26"
+    },
+    "19c3d15af4e63e6d": {
+      "cargos": [
+        "Assistente Administrativo",
+        "Auxiliar Administrativo",
+        "Motorista",
+        "Serviçal",
+        "Vigia"
+      ],
+      "escolaridade": "Fundamental / Médio",
+      "fonte": "pci",
+      "id_unico": "19c3d15af4e63e6d",
+      "inscricao_ate": "2027-04-02",
+      "inscricao_texto": "04/03 a 02/04/2027",
+      "orgao": "Câmara de Juvenília",
+      "salario_ate": "R$ 1.900,00",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/camara-de-juvenilia-mg-abre-concurso-publico-com-vagas-para-diversos-niveis-de-escolaridade",
+      "vagas": "6 vagas",
+      "visto_em": "2026-12-19"
     },
     "1a1cd46d8f69d82b": {
       "cargos": [
@@ -6369,6 +6469,39 @@
       "vagas": "171 vagas",
       "visto_em": "2026-10-15"
     },
+    "321b353e112bc94d": {
+      "cargos": [
+        "Agente de Fiscalização",
+        "Agente de Trânsito",
+        "Agente de Vigilância Sanitária I",
+        "Agente Social",
+        "Assistente de Almoxarife",
+        "Motorista",
+        "Telefonista Atendente",
+        "Analista de Sistemas I",
+        "Arquiteto I",
+        "Assistente Social I",
+        "Auditor Fiscal de Tributos Municipais",
+        "Biólogo I",
+        "Controlador Interno",
+        "Economista I",
+        "Engenheiro Civil I",
+        "Psicólogo I",
+        "Técnico de Esportes I",
+        "Terapeuta Ocupacional"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "321b353e112bc94d",
+      "inscricao_ate": "2027-02-12",
+      "inscricao_texto": "06/01 a 12/02/2027",
+      "orgao": "Prefeitura de Sorocaba",
+      "salario_ate": "R$ 9.842,77",
+      "uf": "SÃO PAULO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842",
+      "vagas": "37 vagas",
+      "visto_em": "2026-12-19"
+    },
     "326cbeba802176eb": {
       "cargos": [
         "Monitor de Creche",
@@ -7732,6 +7865,22 @@
       "url": "https://www.pciconcursos.com.br/noticias/camara-de-quatro-barras-pr-abre-concurso-publico-com-salarios-de-ate-5403",
       "vagas": "17 vagas",
       "visto_em": "2026-10-15"
+    },
+    "3ef33d06cf8d3a30": {
+      "cargos": [
+        "Professor Pedagogo: Anos Iniciais"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "3ef33d06cf8d3a30",
+      "inscricao_ate": "2027-01-06",
+      "inscricao_texto": "06/01/2027",
+      "orgao": "Prefeitura de Sombrio",
+      "salario_ate": "R$ 5.792,63",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sombrio-sc-abre-selecao-para-cadastro-reserva-com-salarios-de-ate-5792",
+      "vagas": "Cadastro reserva",
+      "visto_em": "2026-12-19"
     },
     "3ef8869fb0530ba9": {
       "cargos": [
@@ -10407,6 +10556,30 @@
       "vagas": "85 vagas",
       "visto_em": "2026-11-20"
     },
+    "54d49baf4c32adb8": {
+      "cargos": [
+        "Servente",
+        "Auxiliar de Sala",
+        "Profissional de Apoio Escolar Ensino Fundamental",
+        "Professor B",
+        "Professor B Intérprete de Libras Educação Infantil e Ensino Fundamental",
+        "Professor B Língua Inglesa",
+        "Professor B Geografia Ensino Fundamental",
+        "Professor B Ensino Religioso Ensino Fundamental",
+        "Professor B Ciências Ensino Fundamental, anos finais"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "54d49baf4c32adb8",
+      "inscricao_ate": "2027-01-12",
+      "inscricao_texto": "04 a 12/01/2027",
+      "orgao": "Prefeitura de Schroeder",
+      "salario_ate": "R$ 5.643,69",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-processo-seletivo-para-23-vagas-na-educacao",
+      "vagas": "23 vagas",
+      "visto_em": "2026-12-19"
+    },
     "5504a8220d1425ec": {
       "cargos": [
         "Formação para o Mundo do Trabalho, Módulo de Qualificação Básica"
@@ -11568,6 +11741,25 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itueta-mg-abre-concurso-publico-para-diversos-cargos",
       "vagas": "79 vagas",
       "visto_em": "2026-11-09"
+    },
+    "5ec2b2806824f095": {
+      "cargos": [
+        "Dentista",
+        "Enfermeiro",
+        "Farmacêutico Bioquímico",
+        "Agente Comunitário de Saúde, para as comunidades de Guaiaca dos Pretos e Boa Vista"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "5ec2b2806824f095",
+      "inscricao_ate": "2027-01-05",
+      "inscricao_texto": "24/12/2026 a 05/01/2027",
+      "orgao": "Prefeitura de São João do Triunfo",
+      "salario_ate": "R$ 5.794,18",
+      "uf": "PARANÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-triunfo-pr-abre-processo-seletivo-para-saude-com-salarios-de-ate-5794",
+      "vagas": "4 vagas",
+      "visto_em": "2026-12-19"
     },
     "5ecd7efe4428067a": {
       "cargos": [
@@ -15445,6 +15637,25 @@
       "vagas": "83 vagas",
       "visto_em": "2026-12-12"
     },
+    "79797bccdf8988f3": {
+      "cargos": [
+        "Fonoaudiólogo",
+        "Médico Ginecologista/Obstetra",
+        "Médico Pediatra",
+        "Médico Psiquiatra"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "79797bccdf8988f3",
+      "inscricao_ate": "2027-01-06",
+      "inscricao_texto": "06/01/2027",
+      "orgao": "Prefeitura de Sombrio",
+      "salario_ate": "R$ 23.448,40",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sombrio-sc-abre-selecao-para-formacao-de-cadastro-reserva-com-salarios-de-ate-23448",
+      "vagas": "Cadastro reserva",
+      "visto_em": "2026-12-19"
+    },
     "79a1dcb09ef07ed4": {
       "cargos": [
         "Auxiliar Administrativo",
@@ -18202,6 +18413,85 @@
       "vagas": "5156 vagas",
       "visto_em": "2026-10-21"
     },
+    "90fb6f3b2305df97": {
+      "cargos": [
+        "Analista Administrativo",
+        "Analista Ambiental",
+        "Analista de Controle Interno",
+        "Assistente Social",
+        "Bibliotecário(a)",
+        "Biomédico",
+        "Educador(a) Físico(a)",
+        "Enfermeiro(a)",
+        "Engenheiro Agrônomo",
+        "Farmacêutico",
+        "Fiscal do Meio Ambiente",
+        "Fonoaudiólogo",
+        "Médico Veterinário",
+        "Orientador(a) Social",
+        "Psicólogo",
+        "Zootecnista",
+        "Professor(a) de Artes, 30 horas",
+        "Professor(a) de Artes, 40 horas",
+        "Professor(a) de Música",
+        "Professor de Área Específica, Ciências",
+        "Professor de Educação Física",
+        "Professor de Área Específica, Geografia",
+        "Professor de Área Específica, Matemática",
+        "Professor de Área Específica, Língua Portuguesa",
+        "Professor Pedagogo",
+        "Agente Comunitário de Saúde",
+        "Agente de Combate a Endemias",
+        "Agente de Patrimônio",
+        "Almoxarife",
+        "Assistente de Educação Infantil",
+        "Auxiliar Administrativo",
+        "Auxiliar de Apoio Escolar",
+        "Auxiliar de Farmácia",
+        "Auxiliar de Laboratório",
+        "Borracheiro(a)",
+        "Condutor de Ambulância",
+        "Dinamizador(a) de Laboratório de Informática",
+        "Dinamizador(a) de Sala de Leitura",
+        "Eletricista, Instalador de Linhas Elétricas de Alta e Baixa Tensão",
+        "Eletricista de Instalações de Veículos Automotores",
+        "Fiscal de Serviços Públicos",
+        "Fiscal de Tributos Municipais",
+        "Mecânico",
+        "Merendeiro",
+        "Motorista de Veículo Leve",
+        "Motorista de Veículos Pesados",
+        "Operador de Máquinas",
+        "Recepcionista",
+        "Secretário de Escola",
+        "Técnico Agrícola",
+        "Técnico de Enfermagem",
+        "Técnico de Radiologia",
+        "Técnico(a) de TI",
+        "Agente de Serviços e Obras Públicas",
+        "Agente de Serviços Gerais",
+        "Auxiliar de Pátio",
+        "Auxiliar de Serviços Gerais",
+        "Coletor de Lixo",
+        "Porteiro",
+        "Soldador",
+        "Vigia",
+        "Viveirista",
+        "Zelador(a)",
+        "Zelador de Cemitério"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "90fb6f3b2305df97",
+      "inscricao_ate": "2027-03-04",
+      "inscricao_texto": "10/02 a 04/03/2027",
+      "orgao": "Prefeitura de Silvânia",
+      "salario_ate": "R$ 4.648,64",
+      "uf": "GOIÁS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva",
+      "vagas": "261 vagas",
+      "visto_em": "2026-12-19"
+    },
     "910396375b341576": {
       "cargos": [
         "Técnico Especialista em Atendimento Educacional Especializado (AEE), modalidade geral",
@@ -20877,6 +21167,36 @@
       "vagas": "314 vagas",
       "visto_em": "2026-11-16"
     },
+    "a2b02497127ca944": {
+      "cargos": [
+        "Professor A",
+        "Professor de Educação Especial, deficiência auditiva",
+        "Professor de Educação Especial, deficiência visual",
+        "Professor de Educação Especial, deficiência intelectual",
+        "Professor B, Arte",
+        "Professor B, Inglês",
+        "Professor B, Matemática",
+        "Professor B, Língua Portuguesa",
+        "Professor B, História",
+        "Professor B, Geografia",
+        "Professor B, Ciências",
+        "Professor B, Educação Física",
+        "Professor B, Ensino Religioso",
+        "Professor B, Música",
+        "Pedagogo PP"
+      ],
+      "escolaridade": "Superior",
+      "fonte": "pci",
+      "id_unico": "a2b02497127ca944",
+      "inscricao_ate": "2026-12-23",
+      "inscricao_texto": "23/12/2026",
+      "orgao": "Prefeitura de Marataízes",
+      "salario_ate": "R$ 5.307,67",
+      "uf": "ESPÍRITO SANTO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marataizes-es-abre-selecao-com-134-vagas-para-professores-e-pedagogos",
+      "vagas": "134 vagas",
+      "visto_em": "2026-12-19"
+    },
     "a2d08d6083b644d4": {
       "cargos": [
         "Assistente Administrativo II",
@@ -21368,6 +21688,29 @@
       "url": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-com-5-vagas-para-cargos-tecnico-administrativos-em-educacao",
       "vagas": "5 vagas",
       "visto_em": "2026-12-08"
+    },
+    "a82ecb4b908e390f": {
+      "cargos": [
+        "Fonoaudiólogo",
+        "Médico Clínico Geral",
+        "Médico Especialista em Angiologia",
+        "Médico Especialista em Endocrinologia",
+        "Médico Especialista em Gastroenterologia",
+        "Médico Especialista em Neurologia Pediátrica",
+        "Médico Especialista em Otorrinolaringologia",
+        "Terapeuta Ocupacional"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "a82ecb4b908e390f",
+      "inscricao_ate": "2027-01-14",
+      "inscricao_texto": "14/01/2027",
+      "orgao": "Prefeitura de Brusque",
+      "salario_ate": "R$ 23.336,60",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brusque-sc-abre-selecoes-para-niveis-fundamental-medio-e-superior",
+      "vagas": "10 vagas",
+      "visto_em": "2026-12-19"
     },
     "a862ac3c8dfeae39": {
       "cargos": [
@@ -22723,6 +23066,22 @@
       "vagas": "158 vagas",
       "visto_em": "2026-11-09"
     },
+    "b5ce387e8b5248be": {
+      "cargos": [
+        "Engenheiro Civil"
+      ],
+      "escolaridade": "Superior",
+      "fonte": "pci",
+      "id_unico": "b5ce387e8b5248be",
+      "inscricao_ate": "2027-01-08",
+      "inscricao_texto": "04 a 08/01/2027",
+      "orgao": "Prefeitura de Dores de Guanhães",
+      "salario_ate": "R$ 3.918,35",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dores-de-guanhaes-mg-abre-selecao-para-cargos-de-nivel-superior-com-salarios-de-ate-3918",
+      "vagas": "1 vaga",
+      "visto_em": "2026-12-19"
+    },
     "b5cfea4963c8716d": {
       "cargos": [
         "Professor da Educação Infantil, Ensino Fundamental (anos iniciais) e EJA (anos iniciais)",
@@ -23593,6 +23952,38 @@
       "url": "https://www.pciconcursos.com.br/noticias/mgs-abre-processo-seletivo-com-vagas-imediatas-e-cadastro-de-reserva-em-diversas-areas",
       "vagas": "643 vagas",
       "visto_em": "2026-10-17"
+    },
+    "bbd230f4404300d2": {
+      "cargos": [
+        "Técnico em Segurança do Trabalho",
+        "Técnico em Tecnologia da Informação",
+        "Advogado I",
+        "Analista Contábil I",
+        "Analista de Dados",
+        "Analista de Desenvolvimento Social e Urbano I",
+        "Analista de Planejamento de Operações",
+        "Analista de Planejamento e Políticas Públicas",
+        "Analista de Segurança da Informação",
+        "Analista de Tecnologia da Informação I",
+        "Arquiteto I",
+        "Assistente Social",
+        "Auditor I",
+        "Economista",
+        "Engenheiro I, área de Engenharia Civil",
+        "Geólogo",
+        "Jornalista I"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "bbd230f4404300d2",
+      "inscricao_ate": "2027-02-18",
+      "inscricao_texto": "11/01 a 18/02/2027",
+      "orgao": "CDHU - Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo",
+      "salario_ate": "R$ 16.388,66",
+      "uf": "SÃO PAULO",
+      "url": "https://www.pciconcursos.com.br/noticias/cdhu-sp-abre-concurso-publico-com-100-vagas-e-salarios-de-ate-16388",
+      "vagas": "100 vagas",
+      "visto_em": "2026-12-19"
     },
     "bbd790a236b3a05b": {
       "cargos": [
@@ -24985,6 +25376,50 @@
       "vagas": "64 vagas",
       "visto_em": "2026-10-24"
     },
+    "cb1875d4f5188703": {
+      "cargos": [
+        "Analista de Planejamento Orçamentário e Financeiro",
+        "Analista de Planejamento Urbano",
+        "Analista Fundiário",
+        "Analista Jurídico",
+        "Atendente",
+        "Auxiliar de Farmácia",
+        "Auxiliar de Saúde Bucal",
+        "Entrevistador Social",
+        "Farmacêutico",
+        "Fonoaudiólogo",
+        "Médico Cardiologista",
+        "Médico Clínico Geral",
+        "Médico Endocrinologista",
+        "Médico ESF 40H",
+        "Médico Ginecologista",
+        "Médico Nefrologista",
+        "Médico Oftalmologista",
+        "Médico Pediatra",
+        "Médico Plantonista",
+        "Médico Psiquiatra",
+        "Médico Psiquiatra Infantil",
+        "Médico Urologista",
+        "Monitor de Creche",
+        "Orientador Social",
+        "Profissional de Educação Física Saúde",
+        "Psicólogo",
+        "Secretário de Escola",
+        "Técnico de Enfermagem",
+        "Terapeuta Ocupacional"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "cb1875d4f5188703",
+      "inscricao_ate": "2027-02-15",
+      "inscricao_texto": "18/01 a 15/02/2027",
+      "orgao": "Prefeitura de Tatuí",
+      "salario_ate": "R$ 18.960,98",
+      "uf": "SÃO PAULO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tatui-sp-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-18960",
+      "vagas": "40 vagas",
+      "visto_em": "2026-12-19"
+    },
     "cb7b90f445f7b9d3": {
       "cargos": [
         "Analista de Tecnologia da Informação e Comunicação",
@@ -26243,6 +26678,29 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-abatia-pr-abre-selecao-com-9-vagas-e-salarios-de-ate-4689",
       "vagas": "9 vagas",
       "visto_em": "2026-12-05"
+    },
+    "d54feeaa236f346c": {
+      "cargos": [
+        "Procurador Legislativo",
+        "Auditor Interno Público",
+        "Analista Legislativo - Especialista em Contabilidade",
+        "Analista Legislativo - Especialista Financeiro",
+        "Analista Legislativo - Especialista em Recursos Humanos",
+        "Analista Legislativo - Especialista em Comunicação",
+        "Analista Legislativo - Especialista em Direito",
+        "Analista Legislativo Geral"
+      ],
+      "escolaridade": "Superior",
+      "fonte": "pci",
+      "id_unico": "d54feeaa236f346c",
+      "inscricao_ate": "2027-01-14",
+      "inscricao_texto": "Prorrogado até 14/01/2027",
+      "orgao": "Câmara de Cachoeiro de Itapemirim",
+      "salario_ate": "R$ 7.046,62",
+      "uf": "ESPÍRITO SANTO",
+      "url": "https://www.pciconcursos.com.br/noticias/camara-de-cachoeiro-de-itapemirim-es-prorroga-concurso-publico-com-salarios-de-ate-7046",
+      "vagas": "15 vagas",
+      "visto_em": "2026-12-19"
     },
     "d5b718acd079e82a": {
       "cargos": [
@@ -28198,6 +28656,36 @@
       "vagas": "52 vagas + 147 CR",
       "visto_em": "2026-10-15"
     },
+    "e3eea8e3391b9fca": {
+      "cargos": [
+        "Professor A, educação infantil e anos iniciais do ensino fundamental",
+        "Professor de Educação Especial, deficiência auditiva",
+        "Professor de Educação Especial, deficiência visual",
+        "Professor de Educação Especial, deficiência intelectual",
+        "Professor B, Arte",
+        "Professor B, Inglês",
+        "Professor B, Matemática",
+        "Professor B, Língua Portuguesa",
+        "Professor B, História",
+        "Professor B, Geografia",
+        "Professor B, Ciências",
+        "Professor B, Educação Física",
+        "Professor B, Ensino Religioso",
+        "Professor B, Música",
+        "Pedagogo PP"
+      ],
+      "escolaridade": "Superior",
+      "fonte": "pci",
+      "id_unico": "e3eea8e3391b9fca",
+      "inscricao_ate": "2026-12-23",
+      "inscricao_texto": "23/12/2026",
+      "orgao": "Prefeitura de Marataízes",
+      "salario_ate": "R$ 5.307,67",
+      "uf": "ESPÍRITO SANTO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marataizes-es-abre-selecao-com-290-vagas-para-profissionais-da-educacao-com-salarios-de-ate-5307",
+      "vagas": "290 vagas",
+      "visto_em": "2026-12-19"
+    },
     "e49311be542e4636": {
       "cargos": [
         "Porteiro",
@@ -29237,6 +29725,27 @@
       "vagas": "14 vagas",
       "visto_em": "2026-11-19"
     },
+    "eb185893184d68be": {
+      "cargos": [
+        "Assistente Social",
+        "Auxiliar de Serviços Gerais",
+        "Atendente ao Idoso",
+        "Merendeira",
+        "Agente Administrativo",
+        "Psicólogo"
+      ],
+      "escolaridade": "Fundamental / Superior",
+      "fonte": "pci",
+      "id_unico": "eb185893184d68be",
+      "inscricao_ate": "2027-01-14",
+      "inscricao_texto": "12 a 14/01/2027",
+      "orgao": "SMDHASTH - Secretaria Municipal de Direitos Humanos, Assistência Social, Trabalho e Habitação de Caracol",
+      "salario_ate": "R$ 5.449,69",
+      "uf": "MATO GROSSO DO SUL",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caracol-ms-abre-25-vagas-com-salarios-de-ate-5449",
+      "vagas": "25 vagas",
+      "visto_em": "2026-12-19"
+    },
     "eb37adfc1d32f344": {
       "cargos": [
         "Assistente de Plenário",
@@ -29419,6 +29928,39 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dianopolis-to-abre-processo-seletivo-com-84-vagas-para-nivel-superior",
       "vagas": "84 vagas",
       "visto_em": "2026-12-15"
+    },
+    "ed235adbcf7adf4e": {
+      "cargos": [
+        "Operador de Máquina",
+        "Trabalhador Braçal",
+        "Tratorista",
+        "Servente de Limpeza",
+        "Auxiliar de Serviços",
+        "Motorista",
+        "Auxiliar em Saúde Bucal",
+        "Agente de Defesa Civil",
+        "Técnico em Enfermagem",
+        "Supervisor de Merenda Escolar",
+        "Diretor de Unidade Escolar",
+        "Vice-Diretor de Unidade Escolar",
+        "Enfermeiro",
+        "Fonoaudiólogo",
+        "Arquiteto e Urbanista",
+        "Engenheiro Civil",
+        "Cirurgião Dentista",
+        "Tesoureiro"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "ed235adbcf7adf4e",
+      "inscricao_ate": "2027-01-08",
+      "inscricao_texto": "08/01/2027",
+      "orgao": "Prefeitura de Capela do Alto",
+      "salario_ate": "R$ 5.905,07",
+      "uf": "SÃO PAULO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-24-vagas-e-cadastro-reserva",
+      "vagas": "24 vagas",
+      "visto_em": "2026-12-19"
     },
     "ed3bb2935b1446da": {
       "cargos": [
@@ -30623,6 +31165,26 @@
       "url": "https://www.pciconcursos.com.br/noticias/cref-ro-to-ap-ac-e-rr-abre-selecoes-para-nivel-medio-e-superior",
       "vagas": "10 vagas",
       "visto_em": "2026-10-15"
+    },
+    "f6af74030c27e051": {
+      "cargos": [
+        "Agente de Transporte Escolar II (Motorista)",
+        "Monitor de Transporte Escolar",
+        "Monitor Infantil",
+        "Professor 40H",
+        "Professor 30H"
+      ],
+      "escolaridade": "Fundamental / Superior",
+      "fonte": "pci",
+      "id_unico": "f6af74030c27e051",
+      "inscricao_ate": "2027-01-04",
+      "inscricao_texto": "22/12/2026 a 04/01/2027",
+      "orgao": "Prefeitura de Alto Paraíso",
+      "salario_ate": "R$ 5.387,16",
+      "uf": "RONDÔNIA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-paraiso-ro-abre-processo-seletivo-com-16-vagas-e-salarios-de-ate-5-3-mil-na-educacao",
+      "vagas": "16 vagas",
+      "visto_em": "2026-12-19"
     },
     "f6d641e9da93d7ee": {
       "cargos": [
@@ -32035,6 +32597,6 @@
       "visto_em": "2026-11-16"
     }
   },
-  "total": 939,
+  "total": 958,
   "versao": 1
 }
