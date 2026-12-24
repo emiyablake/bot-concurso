@@ -954,6 +954,78 @@
       "vagas": "6 vagas",
       "visto_em": "2026-10-15"
     },
+    "08e7f4faac3b5b47": {
+      "cargos": [
+        "Auxiliar de Serviços Gerais",
+        "Motorista",
+        "Vigia",
+        "Recepcionista",
+        "Assistente Legislativo",
+        "Assistente de Patrimônio",
+        "Assistente de Recursos Humanos",
+        "Auxiliar de Arquivo",
+        "Auxiliar de Contabilidade",
+        "Ouvidor",
+        "Técnico em Informática",
+        "Técnico de Planejamento e Controle"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico",
+      "fonte": "pci",
+      "id_unico": "08e7f4faac3b5b47",
+      "inscricao_ate": "2027-01-08",
+      "inscricao_texto": "28/12/2026 a 08/01/2027",
+      "orgao": "Câmara de Morrinhos",
+      "salario_ate": "R$ 3.900,00",
+      "uf": "CEARÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/camara-de-morrinhos-ce-abre-concurso-publico-com-16-vagas-e-salarios-de-ate-3900",
+      "vagas": "16 vagas",
+      "visto_em": "2026-12-24"
+    },
+    "08ea314e26d9eef8": {
+      "cargos": [
+        "Agente de Combate às Endemias (ACE) Zona Urbana",
+        "Agente Comunitário de Saúde Beira Rio",
+        "Agente Comunitário de Saúde Vila Nova Conquista",
+        "Assistente Social",
+        "Bioquímico",
+        "Enfermeiro",
+        "Engenheiro Ambiental",
+        "Fiscal de Obras",
+        "Fiscal de Tributos",
+        "Fisioterapeuta",
+        "Médico",
+        "Médico Veterinário",
+        "Nutricionista",
+        "Odontólogo",
+        "Professor Classe A 1º ao 5º ano",
+        "Professor Classe A Educação Infantil",
+        "Professor Classe B 1º ao 5º ano",
+        "Professor Classe B Artes (6º ao 9º ano)",
+        "Professor Classe B Ciências Naturais (6º ao 9º ano)",
+        "Professor Classe B Educação Física (6º ao 9º ano)",
+        "Professor Classe B Educação Infantil",
+        "Professor Classe B Geografia (6º ao 9º ano)",
+        "Professor Classe B História (6º ao 9º ano)",
+        "Professor Classe B Língua Inglesa (6º ao 9º ano)",
+        "Professor Classe B Matemática (6º ao 9º ano)",
+        "Professor Classe B Língua Portuguesa (6º ao 9º ano)",
+        "Psicólogo",
+        "Técnico em Enfermagem",
+        "Técnico em Laboratório",
+        "Técnico em Saúde Bucal"
+      ],
+      "escolaridade": "Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "08ea314e26d9eef8",
+      "inscricao_ate": "2027-01-30",
+      "inscricao_texto": "06 a 30/01/2027",
+      "orgao": "Prefeitura de União",
+      "salario_ate": "R$ 6.156,76",
+      "uf": "PIAUÍ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-uniao-pi-abre-concurso-publico-com-155-vagas-e-formacao-de-cadastro-de-reserva",
+      "vagas": "155 vagas",
+      "visto_em": "2026-12-24"
+    },
     "093947f79e946366": {
       "cargos": [
         "Advogado",
@@ -3664,6 +3736,28 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-montanha-es-abre-processo-seletivo-para-profissionais-de-diversas-areas",
       "vagas": "Vagas",
       "visto_em": "2026-10-15"
+    },
+    "1a26681bfe0ccaa6": {
+      "cargos": [
+        "Agente de Limpeza e Conservação",
+        "Auxiliar de Serviços Administrativos",
+        "Coveiro",
+        "Educador Social",
+        "Eletricista Predial",
+        "Fonoaudiólogo",
+        "Psicólogo"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "1a26681bfe0ccaa6",
+      "inscricao_ate": "2027-01-13",
+      "inscricao_texto": "13/01/2027",
+      "orgao": "Prefeitura de Jaguariaíva",
+      "salario_ate": "R$ 4.506,79",
+      "uf": "PARANÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaguariaiva-pr-abre-selecao-com-36-vagas-e-salarios-de-ate-4-5-mil",
+      "vagas": "36 vagas",
+      "visto_em": "2026-12-24"
     },
     "1a7179affaac580a": {
       "cargos": [
@@ -10128,6 +10222,27 @@
       "vagas": "13 vagas",
       "visto_em": "2026-10-31"
     },
+    "4a21b054ca638538": {
+      "cargos": [
+        "Ajudante Geral",
+        "Bombeiro Hidráulico",
+        "Monitor Tempo Integral",
+        "Professor II, Atividade Específica, Professor de Arte Capoeira",
+        "Agente Comunitário de Saúde",
+        "Educador Físico"
+      ],
+      "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "4a21b054ca638538",
+      "inscricao_ate": "2027-01-08",
+      "inscricao_texto": "04 a 08/01/2027",
+      "orgao": "Prefeitura de Rodeiro",
+      "salario_ate": "R$ 3.246,73",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rodeiro-mg-anuncia-selecao-com-6-vagas-e-salarios-de-ate-3246",
+      "vagas": "6 vagas",
+      "visto_em": "2026-12-24"
+    },
     "4a3709e2f3b3af65": {
       "cargos": [
         "Assistente Social Educação",
@@ -11207,6 +11322,53 @@
       "vagas": "179 vagas",
       "visto_em": "2026-10-15"
     },
+    "53176b9229e24271": {
+      "cargos": [
+        "Assistente de Aluno",
+        "Auxiliar Operacional",
+        "Controlador de Acesso",
+        "Cuidador Escolar",
+        "Fiscal de Rota Transporte Escolar",
+        "Merendeiro",
+        "Monitor de Transporte Escolar",
+        "Motorista",
+        "Motorista de Caminhão Comboio Abastecedor",
+        "Motorista de Transporte Escolar",
+        "Orientador Educacional",
+        "Professor Licenciado Artes",
+        "Professor Licenciado Braille",
+        "Professor Licenciado Ciências",
+        "Professor Licenciado Educação Financeira e Empreendedorismo",
+        "Professor Licenciado Educação Física",
+        "Professor Licenciado Ensino Religioso",
+        "Professor Licenciado Geografia",
+        "Professor Licenciado História",
+        "Professor Licenciado Libras",
+        "Professor Licenciado Língua Espanhola",
+        "Professor Licenciado Língua Inglesa",
+        "Professor Licenciado Língua Portuguesa",
+        "Professor Licenciado Matemática",
+        "Professor Licenciado Pedagogia",
+        "Professor Licenciado Projeto de Vida",
+        "Técnico em Informática",
+        "Vigia",
+        "Professor de Educação Básica Sala de Recursos Multifuncionais",
+        "Professor de Educação Básica Indígena Ensino Fundamental e Infantil I",
+        "Professor de Educação Básica Indígena Ensino Fundamental e Infantil II",
+        "Professor de Educação Básica Indígena Língua Materna"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "53176b9229e24271",
+      "inscricao_ate": "2026-12-31",
+      "inscricao_texto": "28 a 31/12/2026",
+      "orgao": "Prefeitura de Boa Vista",
+      "salario_ate": "R$ 5.130,63",
+      "uf": "RORAIMA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-vista-rr-abre-processo-seletivo-com-1835-vagas-na-educacao",
+      "vagas": "1835 vagas",
+      "visto_em": "2026-12-24"
+    },
     "53f6843451191694": {
       "cargos": [
         "Professor de Educação Infantil, habilitado",
@@ -11953,6 +12115,30 @@
       "vagas": "22 vagas",
       "visto_em": "2026-12-05"
     },
+    "59bf82f6bcd0073a": {
+      "cargos": [
+        "Agente de Copa e Cozinha",
+        "Auxiliar de Serviços Gerais",
+        "Vigia",
+        "Auxiliar de Apoio Administrativo",
+        "Agente Legislativo",
+        "Agente de Contratação",
+        "Assessor Jurídico",
+        "Controlador do Sistema de Controle Interno",
+        "Contador"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "59bf82f6bcd0073a",
+      "inscricao_ate": "2027-01-31",
+      "inscricao_texto": "28/12/2026 a 31/01/2027",
+      "orgao": "Câmara de Pendências",
+      "salario_ate": "R$ 3.500,00",
+      "uf": "RIO GRANDE DO NORTE",
+      "url": "https://www.pciconcursos.com.br/noticias/camara-de-pendencias-rn-abre-concurso-publico-com-11-vagas-imediatas-e-cadastro-de-reserva",
+      "vagas": "11 vagas",
+      "visto_em": "2026-12-24"
+    },
     "5a10a28eaef1cd1c": {
       "cargos": [
         "Administrador",
@@ -12511,6 +12697,24 @@
       "url": "https://www.pciconcursos.com.br/noticias/cigedas-mg-abre-processo-seletivo-com-salarios-de-ate-5152",
       "vagas": "3 vagas",
       "visto_em": "2026-10-15"
+    },
+    "5d8fd35d385c0dbe": {
+      "cargos": [
+        "Professor II não habilitado",
+        "Psicólogo",
+        "Motorista"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "5d8fd35d385c0dbe",
+      "inscricao_ate": "2027-01-13",
+      "inscricao_texto": "28/12/2026 a 13/01/2027",
+      "orgao": "Prefeitura de Alto Bela Vista",
+      "salario_ate": "R$ 11.103,13",
+      "uf": "SANTA CATARINA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-bela-vista-sc-abre-processo-seletivo-com-salarios-de-ate-11103",
+      "vagas": "3 vagas",
+      "visto_em": "2026-12-24"
     },
     "5e0718f6fe2ebb19": {
       "cargos": [
@@ -14068,6 +14272,23 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-baia-da-traicao-pb-abre-concurso-publico-com-vagas-em-diversos-cargos",
       "vagas": "117 vagas",
       "visto_em": "2026-11-10"
+    },
+    "6809e8c1bdf673cb": {
+      "cargos": [
+        "Auxiliar Administrativo",
+        "Técnico de Laboratório Multidisciplinar"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "6809e8c1bdf673cb",
+      "inscricao_ate": "2027-01-10",
+      "inscricao_texto": "Prorrogado até 10/01/2027",
+      "orgao": "UNITAU - Universidade de Taubaté",
+      "salario_ate": "R$ 3.140,70",
+      "uf": "SÃO PAULO",
+      "url": "https://www.pciconcursos.com.br/noticias/unitau-sp-prorroga-inscricoes-de-concurso-publico-em-caraguatatuba",
+      "vagas": "2 vagas",
+      "visto_em": "2026-12-24"
     },
     "68427596e10a146b": {
       "cargos": [
@@ -19495,6 +19716,27 @@
       "vagas": "26 vagas",
       "visto_em": "2026-10-15"
     },
+    "8e3f0336750fcdf7": {
+      "cargos": [
+        "Advogado",
+        "Professor de Educação Física",
+        "Odontólogo",
+        "Coveiro",
+        "Fisioterapeuta",
+        "Psicólogo"
+      ],
+      "escolaridade": "Fundamental / Superior",
+      "fonte": "pci",
+      "id_unico": "8e3f0336750fcdf7",
+      "inscricao_ate": "2027-01-05",
+      "inscricao_texto": "05/01/2027",
+      "orgao": "Prefeitura de Caparaó",
+      "salario_ate": "R$ 5.692,59",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caparao-mg-abre-novos-processos-seletivos-para-diversos-cargos",
+      "vagas": "7 vagas",
+      "visto_em": "2026-12-24"
+    },
     "8e814998451a9a03": {
       "cargos": [
         "Artífice de Obras e Serviços Públicos",
@@ -23890,6 +24132,68 @@
       "vagas": "28 vagas",
       "visto_em": "2026-10-16"
     },
+    "b05b2aa8ed3012de": {
+      "cargos": [
+        "Médico, Estratégia de Saúde da Família",
+        "Enfermeiro, Estratégia de Saúde da Família",
+        "Técnico de Enfermagem, Estratégia de Saúde da Família",
+        "Agente Comunitário de Saúde, Estratégia de Saúde da Família",
+        "Motorista, Estratégia de Saúde da Família",
+        "Odontólogo, Estratégia Saúde Bucal",
+        "Técnico em Saúde Bucal, Estratégia Saúde Bucal",
+        "Fisioterapeuta, equipe multiprofissional",
+        "Fonoaudiólogo, equipe multiprofissional",
+        "Psicólogo, equipe multiprofissional",
+        "Nutricionista, equipe multiprofissional",
+        "Educador Físico, equipe multiprofissional",
+        "Farmacêutico/Bioquímico, Farmácia Básica e Laboratório Municipal",
+        "Atendente de Farmácia, Farmácia Básica e Laboratório Municipal",
+        "Enfermeiro, Unidade Mista de Saúde",
+        "Técnico de Enfermagem, Unidade Mista de Saúde",
+        "Motorista, Unidade Mista de Saúde",
+        "Motorista, Urgência e Emergência",
+        "Auxiliar de Serviços Gerais",
+        "Motorista",
+        "Operador de Máquinas",
+        "Pedreiro",
+        "Professor Pedagogo",
+        "Auxiliar de Professor",
+        "Cuidador",
+        "Merendeira",
+        "Nutricionista",
+        "Porteiro",
+        "Psicopedagogo",
+        "Monitora do Transporte Escolar",
+        "Assistente Social",
+        "Assistente Social, Centro de Referência de Assistência Social",
+        "Psicopedagogo, Centro de Referência de Assistência Social",
+        "Psicólogo, Centro de Referência de Assistência Social",
+        "Técnico Nível Médio, Centro de Referência de Assistência Social",
+        "Educador Físico, Serviço de Convivência e Fortalecimento de Vínculos",
+        "Educadora Social de Nível Superior, Serviço de Convivência e Fortalecimento de Vínculos",
+        "Orientador Social, Serviço de Convivência e Fortalecimento de Vínculos",
+        "Coordenador Geral, Cadastro Único e Programa Bolsa Família",
+        "Subcoordenador, Cadastro Único e Programa Bolsa Família",
+        "Assistente Social, Cadastro Único e Programa Bolsa Família",
+        "Digitador, Cadastro Único e Programa Bolsa Família",
+        "Entrevistador Social, Cadastro Único e Programa Bolsa Família",
+        "Supervisor (Técnico de Referência), Primeira Infância no Sistema Único de Assistência Social",
+        "Visitador (Educador Social), Primeira Infância no Sistema Único de Assistência Social",
+        "Contador, Fundo Municipal de Assistência Social",
+        "Nutricionista, Fundo Municipal de Assistência Social"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "b05b2aa8ed3012de",
+      "inscricao_ate": "2026-12-30",
+      "inscricao_texto": "3 dias úteis da publicação 28 a 30/12/2026",
+      "orgao": "Prefeitura de Bento Fernandes",
+      "salario_ate": null,
+      "uf": "RIO GRANDE DO NORTE",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bento-fernandes-rn-abre-processo-seletivo-com-208-vagas-temporarias",
+      "vagas": "208 vagas",
+      "visto_em": "2026-12-24"
+    },
     "b063650fd5a23beb": {
       "cargos": [
         "Professor",
@@ -25949,6 +26253,34 @@
       "vagas": "139 vagas",
       "visto_em": "2026-11-07"
     },
+    "bcd2f3226ca8faab": {
+      "cargos": [
+        "Professor P-II de Pedagogia, 30 horas",
+        "Professor P-II de Pedagogia, 40 horas",
+        "Professor P-II de Língua Portuguesa",
+        "Professor P-II de História",
+        "Professor P-II de Geografia",
+        "Professor P-II de Língua Inglesa",
+        "Professor P-II de Educação Física",
+        "Auxiliar Administrativo",
+        "Auxiliar de Serviços Gerais",
+        "Motorista",
+        "Psicólogo",
+        "Fonoaudiólogo",
+        "Assistente Social"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "bcd2f3226ca8faab",
+      "inscricao_ate": "2027-01-13",
+      "inscricao_texto": "04 a 13/01/2027",
+      "orgao": "FME - Fundo Municipal de Educação de Caçu",
+      "salario_ate": null,
+      "uf": "GOIÁS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cacu-go-abre-processo-seletivo-para-79-vagas-no-fundo-municipal-de-educacao",
+      "vagas": "79 vagas",
+      "visto_em": "2026-12-24"
+    },
     "bd0d89ac1322b95f": {
       "cargos": [
         "Agente de Apoio Operacional",
@@ -26347,6 +26679,29 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituiutaba-mg-abre-processo-seletivo-com-100-vagas-e-cadastro-de-reserva",
       "vagas": "100 vagas",
       "visto_em": "2026-12-13"
+    },
+    "c3665d60314575a4": {
+      "cargos": [
+        "Agente Comunitário de Saúde",
+        "Inspetor de Alunos",
+        "Motorista",
+        "Enfermeiro",
+        "Farmacêutico",
+        "Fonoaudiólogo",
+        "Psicólogo",
+        "Terapeuta Ocupacional"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "c3665d60314575a4",
+      "inscricao_ate": "2027-02-05",
+      "inscricao_texto": "07/01 a 05/02/2027",
+      "orgao": "Prefeitura de Barrinha",
+      "salario_ate": "R$ 4.012,08",
+      "uf": "SÃO PAULO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-barrinha-sp-abre-concurso-com-salarios-de-ate-4012",
+      "vagas": "8 vagas",
+      "visto_em": "2026-12-24"
     },
     "c367ef8b816b734a": {
       "cargos": [
@@ -26767,6 +27122,25 @@
       "url": "https://www.pciconcursos.com.br/noticias/crbio-01-sp-mt-e-ms-abre-concurso-publico-com-salarios-de-ate-7181",
       "vagas": "15 vagas",
       "visto_em": "2026-10-15"
+    },
+    "c713a90bfa531f94": {
+      "cargos": [
+        "Analista de Sistemas",
+        "Farmacêutico Fiscal",
+        "Assistente Administrativo",
+        "Técnico em Contabilidade"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "c713a90bfa531f94",
+      "inscricao_ate": "2027-01-17",
+      "inscricao_texto": "Reaberto até 17/01/2027",
+      "orgao": "CRF/MG - Conselho Regional de Farmácia do Estado de Minas Gerais",
+      "salario_ate": "R$ 8.889,00",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/crf-mg-reabre-inscricoes-de-concurso-para-profissionais-de-diversas-areas",
+      "vagas": "6 vagas",
+      "visto_em": "2026-12-24"
     },
     "c782d7936900a083": {
       "cargos": [
@@ -27218,6 +27592,33 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-santo-ce-retifica-concurso-para-cargos-de-nivel-superior",
       "vagas": "4 vagas + 12 CR",
       "visto_em": "2026-10-15"
+    },
+    "cb9381fcc941840d": {
+      "cargos": [
+        "Agente Comunitário de Saúde, microárea 09",
+        "Agente Tributário",
+        "Engenheiro Civil",
+        "Fiscal Tributário",
+        "Monitor de Educação Infantil",
+        "Motorista",
+        "Operador de Máquinas",
+        "Operário",
+        "Professor de Matemática",
+        "Professor de Séries Iniciais",
+        "Psicopedagogo",
+        "Servente"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "cb9381fcc941840d",
+      "inscricao_ate": "2027-01-08",
+      "inscricao_texto": "Prorrogado 08/01/2027",
+      "orgao": "Prefeitura de Vitória das Missões",
+      "salario_ate": "R$ 7.214,04",
+      "uf": "RIO GRANDE DO SUL",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-das-missoes-rs-prorroga-inscricoes-de-concurso-com-24-vagas",
+      "vagas": "24 vagas",
+      "visto_em": "2026-12-24"
     },
     "cbcb8e3b34c28980": {
       "cargos": [
@@ -31261,6 +31662,62 @@
       "vagas": "72 vagas",
       "visto_em": "2026-10-24"
     },
+    "e6ba4db6f4b42442": {
+      "cargos": [
+        "Magarefe",
+        "Fateira",
+        "Auxiliar de Serviços Gerais",
+        "Eletricista",
+        "Motorista I",
+        "Motorista II",
+        "Operador de Máquinas Pesadas Tratorista",
+        "Operador de Máquinas Pesadas Retroescavadeira",
+        "Operador de Caldeira",
+        "Secretário Escolar",
+        "Técnico em Enfermagem",
+        "Atendente de Consultório Odontológico",
+        "Agente de Controle de Endemias",
+        "Técnico Ambiental",
+        "Entrevistador Social",
+        "Visitador Sanitário",
+        "Educador Social",
+        "Vigilante",
+        "Assistente Social",
+        "Psicólogo",
+        "Enfermeiro PSF",
+        "Nutricionista",
+        "Fonoaudiólogo",
+        "Fisioterapeuta",
+        "Farmacêutico",
+        "Terapeuta Ocupacional",
+        "Veterinário",
+        "Educador Físico",
+        "Maestro",
+        "Psicopedagogo",
+        "Engenheiro Ambiental",
+        "Médico PSF",
+        "Cirurgião Dentista",
+        "Auditor Fiscal",
+        "Professor PEB-II Educação Física",
+        "Professor PEB-II Língua Inglesa",
+        "Professor PEB-II Libras",
+        "Professor PEB-II Pedagogia",
+        "Professor PEB-II História",
+        "Professor PEB-II Língua Portuguesa",
+        "Professor PEB-II Matemática"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "e6ba4db6f4b42442",
+      "inscricao_ate": "2027-01-25",
+      "inscricao_texto": "25/01/2027",
+      "orgao": "Prefeitura de Solonópole",
+      "salario_ate": "R$ 9.500,37",
+      "uf": "CEARÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-solonopole-ce-abre-concurso-com-186-vagas-e-cadastro-reserva",
+      "vagas": "186 vagas",
+      "visto_em": "2026-12-24"
+    },
     "e6e3c6f7d67fc441": {
       "cargos": [
         "Analista em Saúde / Enfermeiro I Tutor(a)",
@@ -35143,6 +35600,6 @@
       "visto_em": "2026-12-21"
     }
   },
-  "total": 1035,
+  "total": 1050,
   "versao": 1
 }
