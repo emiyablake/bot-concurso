@@ -1815,6 +1815,25 @@
       "vagas": "84 vagas",
       "visto_em": "2026-10-15"
     },
+    "0d6b65198a6a0ac4": {
+      "cargos": [
+        "Professor",
+        "Assistente Social",
+        "Nutricionista",
+        "Psicólogo(a)"
+      ],
+      "escolaridade": "Superior",
+      "fonte": "pci",
+      "id_unico": "0d6b65198a6a0ac4",
+      "inscricao_ate": "2027-01-08",
+      "inscricao_texto": "06 a 08/01/2027",
+      "orgao": "Prefeitura de São Paulo de Olivença",
+      "salario_ate": "R$ 4.434,52",
+      "uf": "AMAZONAS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-paulo-de-olivenca-am-abre-processo-seletivo-com-194-vagas-de-nivel-superior",
+      "vagas": "194 vagas",
+      "visto_em": "2026-12-29"
+    },
     "0d86b0fcd1b96ce4": {
       "cargos": [
         "Assistente Terapêutica",
@@ -3802,6 +3821,23 @@
       "vagas": "6 vagas",
       "visto_em": "2026-11-12"
     },
+    "191a040cc305523d": {
+      "cargos": [
+        "Cozinheiro",
+        "Agente de Serviço Educacional"
+      ],
+      "escolaridade": "Fundamental / Superior",
+      "fonte": "pci",
+      "id_unico": "191a040cc305523d",
+      "inscricao_ate": "2027-01-07",
+      "inscricao_texto": "07/01/2027",
+      "orgao": "Prefeitura de Três Corações",
+      "salario_ate": "R$ 3.186,42",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tres-coracoes-mg-abre-processos-seletivos-para-a-rede-municipal-de-ensino",
+      "vagas": "2 vagas",
+      "visto_em": "2026-12-29"
+    },
     "19594eacee3caa6a": {
       "cargos": [
         "Fisioterapeuta",
@@ -5709,6 +5745,32 @@
       "vagas": "58 vagas",
       "visto_em": "2026-11-26"
     },
+    "26641f1530ac1004": {
+      "cargos": [
+        "Facilitador de Oficina de Corte e Costura (SCFV/PAIF)",
+        "Facilitador de Oficina de Artesanato (SCFV)",
+        "Facilitador de Oficina de Música, Percussão, Psicomotricidade e Ludicidade (SCFV)",
+        "Educador Físico de Ritmo e Dança (SCFV)",
+        "Educador Físico de Ginástica, Alongamento e Jogos (SCFV)",
+        "Instrutor de Artes Marciais (SCFV)",
+        "Orientador Social de Abordagem Social",
+        "Orientador Social (SCFV)",
+        "Técnico de Nível Superior em Serviço Social (SCFV/PAIF/PAEFI/Abordagem Social)",
+        "Técnico de Nível Superior em Psicologia (SCFV/PAIF/PAEFI/Abordagem Social)",
+        "Motorista"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "26641f1530ac1004",
+      "inscricao_ate": "2026-12-30",
+      "inscricao_texto": "Prorrogado até 30/12/2026",
+      "orgao": "Prefeitura de Timóteo",
+      "salario_ate": "R$ 4.269,00",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-timoteo-mg-prorroga-processo-seletivo-com-25-vagas-para-assistencia-social",
+      "vagas": "25 vagas",
+      "visto_em": "2026-12-29"
+    },
     "26cf6da1dff8333d": {
       "cargos": [
         "Professor Pedagogo"
@@ -6275,6 +6337,25 @@
       "url": "https://www.pciconcursos.com.br/noticias/cro-se-abre-concurso-publico-com-salarios-de-ate-4504",
       "vagas": "3 vagas + 80 CR",
       "visto_em": "2026-10-15"
+    },
+    "2a0ef2bbe75ad015": {
+      "cargos": [
+        "Assistente Administrativo",
+        "Auxiliar de Serviços Gerais",
+        "Merendeira(o)",
+        "Vigia"
+      ],
+      "escolaridade": "Fundamental Incompleto / Fundamental / Médio",
+      "fonte": "pci",
+      "id_unico": "2a0ef2bbe75ad015",
+      "inscricao_ate": "2027-01-08",
+      "inscricao_texto": "06 a 08/01/2027",
+      "orgao": "Prefeitura de São Paulo de Olivença",
+      "salario_ate": "R$ 1.743,00",
+      "uf": "AMAZONAS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-paulo-de-olivenca-am-divulga-processo-seletivo-com-355-vagas-para-semed",
+      "vagas": "355 vagas",
+      "visto_em": "2026-12-29"
     },
     "2a919e7264ba6e33": {
       "cargos": [
@@ -12900,6 +12981,42 @@
       "vagas": "76 vagas",
       "visto_em": "2026-10-15"
     },
+    "5c02e39e8906a506": {
+      "cargos": [
+        "Operador de Máquina Pesada",
+        "Agente Administrativo",
+        "Agente de Endemias",
+        "Auxiliar de Consultório Dentário",
+        "Técnico de Enfermagem",
+        "Técnico em Raio X",
+        "Técnico/Instrutor de Informática",
+        "Educador Social",
+        "Enfermeiro",
+        "Fisioterapeuta",
+        "Fonoaudiólogo",
+        "Médico Ortopedista",
+        "Médico Cardiologista",
+        "Médico Clínico Geral",
+        "Médico Pediatra",
+        "Nutricionista",
+        "Odontólogo",
+        "Psicólogo",
+        "Técnico/Instrutor de Basquetebol",
+        "Técnico/Instrutor de Handebol",
+        "Técnico/Instrutor de Voleibol"
+      ],
+      "escolaridade": "Fundamental Incompleto / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "5c02e39e8906a506",
+      "inscricao_ate": "2027-01-27",
+      "inscricao_texto": "27/01/2027",
+      "orgao": "Prefeitura de Mandaguaçu",
+      "salario_ate": "R$ 9.354,62",
+      "uf": "PARANÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguacu-pr-abre-concurso-publico-para-todos-os-niveis-de-escolaridade",
+      "vagas": "49 vagas",
+      "visto_em": "2026-12-29"
+    },
     "5c260f33c588e0b7": {
       "cargos": [
         "Auxiliar de Desenvolvimento Infantil",
@@ -18568,6 +18685,36 @@
       "vagas": "115 vagas",
       "visto_em": "2026-11-30"
     },
+    "8048d8bc91eb7e49": {
+      "cargos": [
+        "Agente Comunitário de Saúde",
+        "Dentista",
+        "Eletricista",
+        "Fiscal de Tributos, Obras e Posturas Públicas",
+        "Médico",
+        "Médico Veterinário",
+        "Nutricionista",
+        "Operador de Máquinas",
+        "Operário Braçal",
+        "Pedreiro",
+        "Procurador Jurídico",
+        "Professor",
+        "Técnico de Enfermagem",
+        "Técnico em Radiologia",
+        "Vigia"
+      ],
+      "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "8048d8bc91eb7e49",
+      "inscricao_ate": "2027-01-31",
+      "inscricao_texto": "31/01/2027",
+      "orgao": "Prefeitura de Formosa do Oeste",
+      "salario_ate": "R$ 15.484,61",
+      "uf": "PARANÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-oeste-pr-abre-concurso-publico-com-23-vagas-e-salarios-de-ate-15484",
+      "vagas": "23 vagas",
+      "visto_em": "2026-12-29"
+    },
     "812b38467e649c44": {
       "cargos": [
         "Auxiliar de Limpeza I",
@@ -20573,6 +20720,28 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-virgem-da-lapa-mg-abre-processo-seletivo-com-103-vagas-na-educacao",
       "vagas": "103 vagas",
       "visto_em": "2026-12-21"
+    },
+    "8fec7c83da1a88b0": {
+      "cargos": [
+        "Auxiliar Administrativo",
+        "Técnico em Informática",
+        "Analista de Conteúdo e IA",
+        "Analista de Recursos Humanos",
+        "Contador",
+        "Procurador Jurídico",
+        "Fiscal"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "8fec7c83da1a88b0",
+      "inscricao_ate": "2027-01-14",
+      "inscricao_texto": "Prorrogado até 14/01/2027",
+      "orgao": "CRO/PR - Conselho Regional de Odontologia do Paraná",
+      "salario_ate": "R$ 14.318,45",
+      "uf": "PARANÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-ate-14318",
+      "vagas": "12 vagas",
+      "visto_em": "2026-12-29"
     },
     "90678b5f49b2a737": {
       "cargos": [
@@ -26193,6 +26362,24 @@
       "vagas": "36 vagas",
       "visto_em": "2026-12-12"
     },
+    "b7f21123321a09e0": {
+      "cargos": [
+        "Dentista",
+        "Enfermeiro",
+        "Fiscal Ambiental"
+      ],
+      "escolaridade": "Fundamental Incompleto / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "b7f21123321a09e0",
+      "inscricao_ate": "2027-01-26",
+      "inscricao_texto": "26/01/2027",
+      "orgao": "Prefeitura de Alecrim",
+      "salario_ate": "R$ 5.534,04",
+      "uf": "RIO GRANDE DO SUL",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alecrim-rs-abre-concurso-publico-com-salarios-de-ate-5534",
+      "vagas": "3 vagas",
+      "visto_em": "2026-12-29"
+    },
     "b80352f9725c96d8": {
       "cargos": [
         "Administrador, Campo Grande",
@@ -27219,6 +27406,29 @@
       "url": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se",
       "vagas": "65 vagas",
       "visto_em": "2026-12-25"
+    },
+    "bd8febdb04ad14c0": {
+      "cargos": [
+        "Professor - Polivalência (Pedagogia)",
+        "Professor de Matemática",
+        "Professor de Informática",
+        "Professor de Educação Física",
+        "Psicólogo",
+        "Psicopedagogo",
+        "Fonoaudiólogo",
+        "Assistente Social"
+      ],
+      "escolaridade": "Magistério / Superior",
+      "fonte": "pci",
+      "id_unico": "bd8febdb04ad14c0",
+      "inscricao_ate": "2027-01-11",
+      "inscricao_texto": "Reaberto até 11/01/2027",
+      "orgao": "Prefeitura de Francisco Ayres",
+      "salario_ate": "R$ 2.969,00",
+      "uf": "PIAUÍ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-francisco-ayres-pi-retoma-processo-seletivo-com-17-vagas",
+      "vagas": "17 vagas",
+      "visto_em": "2026-12-29"
     },
     "bdfa4383b87e1324": {
       "cargos": [
@@ -32300,6 +32510,38 @@
       "vagas": "290 vagas",
       "visto_em": "2026-12-19"
     },
+    "e46cd2f5e6dafa71": {
+      "cargos": [
+        "Professor da Educação Infantil, Ensino Fundamental (anos iniciais) e EJA (anos iniciais)",
+        "Professor de Língua Portuguesa",
+        "Professor de Matemática",
+        "Professor de Ciências",
+        "Professor de História",
+        "Professor de Geografia",
+        "Professor de Língua Inglesa",
+        "Professor de Educação Especial",
+        "Professor de Educação Física",
+        "Psicopedagogo",
+        "Psicólogo",
+        "Professor Auxiliar da Educação Especial",
+        "Professor Auxiliar da Educação Infantil",
+        "Manipulador de Alimentos (Merendeiro)",
+        "Vigia ou Porteiro",
+        "Agente Administrativo Educacional",
+        "Auxiliar de Serviços Gerais"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "e46cd2f5e6dafa71",
+      "inscricao_ate": null,
+      "inscricao_texto": "Revogado",
+      "orgao": "Prefeitura de Glória do Goitá",
+      "salario_ate": "R$ 2.800,00",
+      "uf": "PERNAMBUCO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gloria-do-goita-pe-revoga-processo-seletivo-com-279-vagas-na-educacao",
+      "vagas": "279 vagas",
+      "visto_em": "2026-12-29"
+    },
     "e49311be542e4636": {
       "cargos": [
         "Porteiro",
@@ -34045,6 +34287,33 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mallet-pr-abre-processo-seletivo-com-salarios-de-ate-10440",
       "vagas": "8 vagas",
       "visto_em": "2026-10-20"
+    },
+    "ef1a1b91e72f67e3": {
+      "cargos": [
+        "Agente de Apoio de Transporte e Inspetoria Escolar",
+        "Merendeira",
+        "Motorista",
+        "Atendente de Creche",
+        "Auxiliar de Berçário",
+        "Profissional de Apoio Escolar",
+        "Professor de Educação Artística",
+        "Professor de Educação Especial",
+        "Professor de Educação Física",
+        "Professor de Educação Infantil",
+        "Professor de Ensino Fundamental",
+        "Professor de Língua Inglesa"
+      ],
+      "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Magistério / Superior",
+      "fonte": "pci",
+      "id_unico": "ef1a1b91e72f67e3",
+      "inscricao_ate": "2027-01-12",
+      "inscricao_texto": "12/01/2027",
+      "orgao": "Prefeitura de Mandaguaçu",
+      "salario_ate": "R$ 5.250,80",
+      "uf": "PARANÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguacu-pr-abre-concurso-publico-com-111-vagas-imediatas",
+      "vagas": "111 vagas",
+      "visto_em": "2026-12-29"
     },
     "ef3636fc9ddd5eb0": {
       "cargos": [
@@ -36646,6 +36915,6 @@
       "visto_em": "2026-12-21"
     }
   },
-  "total": 1084,
+  "total": 1095,
   "versao": 1
 }
