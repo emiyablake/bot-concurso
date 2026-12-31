@@ -263,6 +263,33 @@
       "vagas": "7 vagas",
       "visto_em": "2026-12-19"
     },
+    "03bd747d902ac4e1": {
+      "cargos": [
+        "Professor de Educação Infantil, creche",
+        "Professor de Educação Infantil, pré-escola",
+        "Professor de Ensino Fundamental, anos iniciais",
+        "Professor de Língua Portuguesa",
+        "Professor de Matemática",
+        "Professor de Língua Inglesa",
+        "Professor de Educação Física",
+        "Agente Administrativo",
+        "Auxiliar de Serviços Gerais",
+        "Merendeiro(a)",
+        "Vigia",
+        "Professor(a)"
+      ],
+      "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Magistério / Superior",
+      "fonte": "pci",
+      "id_unico": "03bd747d902ac4e1",
+      "inscricao_ate": "2027-01-11",
+      "inscricao_texto": "04 a 11/01/2027",
+      "orgao": "Prefeitura de Japurá",
+      "salario_ate": "R$ 2.565,32",
+      "uf": "AMAZONAS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-japura-am-abre-processo-seletivo-com-491-vagas-na-educacao",
+      "vagas": "491 vagas",
+      "visto_em": "2026-12-31"
+    },
     "03d37cbb23e21b0c": {
       "cargos": [
         "Assistente Administrativo",
@@ -360,6 +387,45 @@
       "url": "https://www.pciconcursos.com.br/noticias/if-sudeste-mg-abre-concurso-publico-para-profissionais-tecnico-administrativos-em-educacao",
       "vagas": "28 vagas",
       "visto_em": "2026-12-10"
+    },
+    "043ce09d271f2244": {
+      "cargos": [
+        "Apoio Educacional/Monitor de Transporte",
+        "Instrutor de Fanfarra",
+        "Motorista de Transporte Escolar categoria D",
+        "Profissional de Apoio da Educação Especial",
+        "Auxiliar de Educação Infantil",
+        "Intérprete de Libras",
+        "Professor da Educação Infantil",
+        "Professor do 1º ao 5º Ano: 1º e 2º anos, alfabetizador",
+        "Professor do 1º ao 5º Ano: 3º, 4º e 5º anos",
+        "Professor de Língua Portuguesa",
+        "Professor de Língua Inglesa",
+        "Professor de Matemática",
+        "Professor de Ciências",
+        "Professor de História",
+        "Professor de Geografia",
+        "Professor de Educação Física",
+        "Professor da Sala de Recursos Multifuncionais",
+        "Professor de Língua Portuguesa, código 18",
+        "Professor de Língua Portuguesa, código 19",
+        "Professor do 1º ao 5º Ano",
+        "Professor de Educação Física: Natação",
+        "Professor de Educação Física: Judô",
+        "Professor de Educação Física, código 25",
+        "Professor de Educação Física, código 26"
+      ],
+      "escolaridade": "Fundamental / Médio / Magistério / Superior",
+      "fonte": "pci",
+      "id_unico": "043ce09d271f2244",
+      "inscricao_ate": "2027-01-07",
+      "inscricao_texto": "06 a 07/01/2027",
+      "orgao": "Prefeitura de Palmeira dos Índios",
+      "salario_ate": "R$ 2.565,32",
+      "uf": "ALAGOAS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmeira-dos-indios-al-abre-540-vagas-para-a-educacao",
+      "vagas": "540 vagas",
+      "visto_em": "2026-12-31"
     },
     "044fcaf68c77489e": {
       "cargos": [
@@ -4138,6 +4204,37 @@
       "vagas": "20 vagas",
       "visto_em": "2026-10-30"
     },
+    "1acda92aa2e5fb8f": {
+      "cargos": [
+        "Professor de Educação Infantil",
+        "Professor de Língua Portuguesa",
+        "Professor de Matemática",
+        "Professor de Ciências",
+        "Professor de Geografia",
+        "Professor de História",
+        "Professor de Educação Física",
+        "Professor de Ensino Fundamental dos Anos Iniciais",
+        "Auxiliar de Sala",
+        "Agente Comunitário de Saúde",
+        "Agente de Endemias",
+        "Técnico de Enfermagem",
+        "Enfermeiro",
+        "Dentista",
+        "Auxiliar de Saúde Bucal",
+        "Gari"
+      ],
+      "escolaridade": "Fundamental Incompleto / Médio / Magistério / Técnico / Superior Incompleto / Superior",
+      "fonte": "pci",
+      "id_unico": "1acda92aa2e5fb8f",
+      "inscricao_ate": "2027-01-05",
+      "inscricao_texto": "05/01/2027",
+      "orgao": "Prefeitura de Marcolândia",
+      "salario_ate": "R$ 4.750,00",
+      "uf": "PIAUÍ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marcolandia-pi-abre-selecao-publica-com-84-vagas-e-reserva",
+      "vagas": "84 vagas",
+      "visto_em": "2026-12-31"
+    },
     "1af85ad424cdd4da": {
       "cargos": [
         "Agente de Manutenção e Conservação",
@@ -5464,6 +5561,28 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-luiz-do-anaua-rr-abre-126-vagas-na-area-da-educacao",
       "vagas": "126 vagas",
       "visto_em": "2026-12-30"
+    },
+    "236ec55569a10ab1": {
+      "cargos": [
+        "Motorista",
+        "Agente Comunitário de Saúde",
+        "Agente de Controle de Vetores",
+        "PEB I",
+        "PEB II Educação Física",
+        "Diretor de Escola",
+        "Coordenador Pedagógico"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "236ec55569a10ab1",
+      "inscricao_ate": "2027-01-21",
+      "inscricao_texto": "04 a 21/01/2027",
+      "orgao": "Prefeitura do Município de Palmares Paulista",
+      "salario_ate": "R$ 6.156,76",
+      "uf": "SÃO PAULO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmares-paulista-sp-abre-concurso-publico-com-salarios-de-ate-6156",
+      "vagas": "11 vagas",
+      "visto_em": "2026-12-31"
     },
     "2389726d701a0412": {
       "cargos": [
@@ -13260,6 +13379,27 @@
       "vagas": "55 vagas",
       "visto_em": "2026-11-09"
     },
+    "5c7fb0b1bcd49607": {
+      "cargos": [
+        "Serviços Gerais",
+        "Técnico Legislativo",
+        "Advogado",
+        "Analista de Tecnologia e Informação",
+        "Analista Legislativo",
+        "Contador"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "5c7fb0b1bcd49607",
+      "inscricao_ate": "2027-04-08",
+      "inscricao_texto": "08/03 a 08/04/2027",
+      "orgao": "Câmara de Guapé",
+      "salario_ate": "R$ 6.000,00",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/camara-de-guape-mg-abre-concurso-publico-com-salarios-de-ate-6000",
+      "vagas": "6 vagas",
+      "visto_em": "2026-12-31"
+    },
     "5c8eb1f6be053404": {
       "cargos": [
         "Motorista, categoria D",
@@ -15221,6 +15361,109 @@
       "vagas": "171 vagas",
       "visto_em": "2026-11-11"
     },
+    "68a7a2635944b500": {
+      "cargos": [
+        "Agente Administrativo, sede urbana",
+        "Agente Administrativo, sede rural",
+        "Agente Administrativo, Matias",
+        "Agente Administrativo, Porfírio Sampaio",
+        "Secretária Escolar, sede urbana",
+        "Professor Educação Infantil, sede urbana",
+        "Professor Educação Infantil, sede rural",
+        "Professor Educação Infantil, Matias",
+        "Professor Educação Infantil, Porfírio Sampaio",
+        "Professor Educação Infantil, Sebastião de Abreu",
+        "Professor Anos Iniciais, sede urbana",
+        "Professor Anos Iniciais, sede rural",
+        "Professor Anos Iniciais, Matias",
+        "Professor Anos Iniciais, Porfírio Sampaio",
+        "Professor Anos Iniciais, Sebastião de Abreu",
+        "Professor Anos Finais, História, sede rural",
+        "Professor Anos Finais, História, Matias",
+        "Professor Anos Finais, História, Porfírio Sampaio",
+        "Professor Anos Finais, Geografia, sede urbana",
+        "Professor Anos Finais, Geografia, sede rural",
+        "Professor Anos Finais, Geografia, Matias",
+        "Professor Anos Finais, Geografia, Porfírio Sampaio",
+        "Professor Anos Finais, Ciências, sede urbana",
+        "Professor Anos Finais, Ciências, Matias",
+        "Professor Anos Finais, Ciências, Porfírio Sampaio",
+        "Professor Anos Finais, Educação Física, Sebastião de Abreu",
+        "Professor Anos Finais, Educação Física, Matias",
+        "Professor Anos Finais, Educação Física, Porfírio Sampaio",
+        "Professor Anos Finais, Língua Inglesa, sede urbana",
+        "Professor Anos Finais, Língua Inglesa, Matias",
+        "Professor Anos Finais, Língua Portuguesa, sede urbana",
+        "Professor Anos Finais, Língua Portuguesa, sede rural",
+        "Professor Anos Finais, Língua Portuguesa, Matias",
+        "Professor Anos Finais, Língua Portuguesa, Porfírio Sampaio",
+        "Professor Anos Finais, Matemática, sede urbana",
+        "Professor Anos Finais, Matemática, sede rural",
+        "Professor Anos Finais, Matemática, Matias",
+        "Professor Anos Finais, Matemática, Porfírio Sampaio",
+        "Professor Anos Finais, Matemática, Sebastião de Abreu",
+        "Professor de AEE, sede urbana",
+        "Professor de AEE, sede rural",
+        "Professor de AEE, Sebastião de Abreu",
+        "Professor de AEE, Matias",
+        "Professor de AEE, Porfírio Sampaio",
+        "Professor de EJA, sede urbana",
+        "Professor de EJA, sede rural",
+        "Professor de EJA, Matias",
+        "Professor de EJA, Porfírio Sampaio",
+        "Auxiliar de Serviços Gerais, Limpeza/Merendeira, sede urbana",
+        "Auxiliar de Serviços Gerais, Limpeza/Merendeira, sede rural",
+        "Auxiliar de Serviços Gerais, Limpeza/Merendeira, Matias",
+        "Auxiliar de Serviços Gerais, Limpeza/Merendeira, Porfírio Sampaio",
+        "Auxiliar de Serviços Gerais, Limpeza/Merendeira, Sebastião de Abreu",
+        "Vigia, sede urbana",
+        "Vigia, sede rural",
+        "Vigia, Matias",
+        "Vigia, Porfírio Sampaio",
+        "Motorista Categoria D, sede urbana",
+        "Psicólogo, sede urbana",
+        "Assistente Social, sede urbana",
+        "Nutricionista, sede urbana",
+        "Psicopedagoga, sede urbana",
+        "Engenheiro Agrônomo",
+        "Assistente Social",
+        "Psicólogo",
+        "Agente Administrativo",
+        "Agente Social",
+        "Motorista",
+        "Auxiliar de Serviços Gerais",
+        "Orientador Social (Geral)",
+        "Orientador Social (Maracajá)",
+        "Orientador Social (Providência)",
+        "Auxiliar de Serviços Gerais, Saneamento Básico",
+        "Bombeiro Hidráulico",
+        "Auxiliar de Serviços, Coveiro",
+        "Operador de Máquinas Pesadas",
+        "Tratorista",
+        "Enfermeiro(a)",
+        "Técnico de Enfermagem",
+        "Cirurgião Dentista",
+        "Auxiliar de Saúde Bucal",
+        "Fisioterapeuta",
+        "Terapeuta Ocupacional",
+        "Fonoaudióloga",
+        "Educador Físico",
+        "Farmacêutico",
+        "Monitor de Arte",
+        "Vigia"
+      ],
+      "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "68a7a2635944b500",
+      "inscricao_ate": "2027-01-06",
+      "inscricao_texto": "05 a 06/01/2027",
+      "orgao": "Prefeitura de Pentecoste",
+      "salario_ate": "R$ 5.140,36",
+      "uf": "CEARÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pentecoste-ce-abre-processo-seletivo-com-273-vagas-temporarias",
+      "vagas": "273 vagas",
+      "visto_em": "2026-12-31"
+    },
     "68cdd75e520cc4c8": {
       "cargos": [
         "Operador de Máquinas",
@@ -15349,6 +15592,43 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-abelardo-luz-sc-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva",
       "vagas": "13 vagas",
       "visto_em": "2026-11-23"
+    },
+    "691a2551dcebdef8": {
+      "cargos": [
+        "Professor de Pedagogia 30h",
+        "Professor de Pedagogia 40h",
+        "Professor de Letras 30h",
+        "Professor de Matemática 30h",
+        "Professor de Biologia 30h",
+        "Professor de História 30h",
+        "Professor de Pedagogia 20h",
+        "Professor de Letras/Português 20h",
+        "Professor de Inglês 20h",
+        "Professor de Matemática 20h",
+        "Professor de Biologia 20h",
+        "Professor de História 20h",
+        "Professor de Educação Física 20h",
+        "Professor de Computação",
+        "Professor de Capoeira",
+        "Professor de Sala de AEE",
+        "Auxiliar de Serviços Gerais",
+        "Merendeiro(a)",
+        "Porteiro",
+        "Auxiliar Administrativo",
+        "Motorista",
+        "Guarda Patrimonial"
+      ],
+      "escolaridade": "Alfabetizado / Fundamental Incompleto / Médio / Magistério / Superior",
+      "fonte": "pci",
+      "id_unico": "691a2551dcebdef8",
+      "inscricao_ate": "2027-01-08",
+      "inscricao_texto": "Reaberto até 08/01/2027",
+      "orgao": "Secretaria Municipal de Educação de Dom Expedito Lopes",
+      "salario_ate": "R$ 5.130,63",
+      "uf": "PIAUÍ",
+      "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-dom-expedito-lopes-pi-reabre-selecao-com-34-vagas",
+      "vagas": "34 vagas",
+      "visto_em": "2026-12-31"
     },
     "69472f30c7d6911a": {
       "cargos": [
@@ -19026,6 +19306,24 @@
       "vagas": "82 vagas",
       "visto_em": "2026-11-28"
     },
+    "8147a6c66874cf69": {
+      "cargos": [
+        "Técnico em Segurança do Trabalho",
+        "Enfermeiro",
+        "Analista de Sistemas"
+      ],
+      "escolaridade": "Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "8147a6c66874cf69",
+      "inscricao_ate": "2027-01-10",
+      "inscricao_texto": "10/01/2027",
+      "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
+      "salario_ate": "R$ 6.091,61",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-diferentes-areas",
+      "vagas": "Cadastro reserva",
+      "visto_em": "2026-12-31"
+    },
     "8147cccb4e71e6de": {
       "cargos": [
         "Agente de Segurança",
@@ -19249,6 +19547,33 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-goiana-pe-abre-selecao-com-salarios-de-ate-8926",
       "vagas": "166 vagas",
       "visto_em": "2026-10-15"
+    },
+    "8243242309e7ed3c": {
+      "cargos": [
+        "Servente Escolar",
+        "Motorista",
+        "Monitor de Educação Infantil",
+        "Especialista em Educação",
+        "Professor da Educação Básica II",
+        "Professor da Educação Básica III, Ciências",
+        "Professor da Educação Básica III, Educação Física",
+        "Professor da Educação Básica III, Geografia",
+        "Professor da Educação Básica III, História",
+        "Professor da Educação Básica III, Inglês",
+        "Professor da Educação Básica III, Matemática",
+        "Professor da Educação Básica III, Português"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "8243242309e7ed3c",
+      "inscricao_ate": "2027-01-02",
+      "inscricao_texto": "Prorrogado até 02/01/2027",
+      "orgao": "Prefeitura de Ouro Branco",
+      "salario_ate": "R$ 4.647,95",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ouro-branco-mg-prorroga-inscricoes-de-selecao-com-72-vagas",
+      "vagas": "72 vagas",
+      "visto_em": "2026-12-31"
     },
     "8247364354815a05": {
       "cargos": [
@@ -20930,6 +21255,34 @@
       "vagas": "2 vagas",
       "visto_em": "2026-10-15"
     },
+    "8eb6bf0f241f34f9": {
+      "cargos": [
+        "Fiscal de Obras",
+        "Professor de Música",
+        "Professor de Ciências",
+        "Professor de Educação Física",
+        "Professor de Matemática",
+        "Psicólogo, Educação",
+        "Assistente Social, Assistência",
+        "Educador Social Primeira Infância",
+        "Supervisor da Primeira Infância",
+        "Professor do Ensino Fundamental",
+        "Orientador Social",
+        "Vigilante Socioassistencial",
+        "Entrevistador do Cadastro Único"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "8eb6bf0f241f34f9",
+      "inscricao_ate": "2027-01-12",
+      "inscricao_texto": "Prorrogado até 12/01/2027",
+      "orgao": "Prefeitura de Jardim do Seridó",
+      "salario_ate": "R$ 10.000,00",
+      "uf": "RIO GRANDE DO NORTE",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jardim-do-serido-rn-prorroga-processo-seletivo-com-25-vagas-e-cadastro-de-reserva",
+      "vagas": "25 vagas",
+      "visto_em": "2026-12-31"
+    },
     "8ecc4db64257a9e5": {
       "cargos": [
         "Assistente de Aluno",
@@ -21640,6 +21993,32 @@
       "vagas": "8 vagas",
       "visto_em": "2026-10-22"
     },
+    "92d948165f954e4a": {
+      "cargos": [
+        "Motorista",
+        "Assistente Social",
+        "Fonoaudiólogo",
+        "Professor II de Pedagogia",
+        "Professor II de Educação Física",
+        "Auxiliar de Serviços Internos",
+        "Auxiliar de Serviços Externos",
+        "Agente de Serviços Gerais",
+        "Agente Administrativo",
+        "Monitor",
+        "Instrutor de Esportes"
+      ],
+      "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "92d948165f954e4a",
+      "inscricao_ate": "2027-01-06",
+      "inscricao_texto": "Prorrogado até 06/01/2027",
+      "orgao": "Prefeitura de São José dos Quatro Marcos",
+      "salario_ate": "R$ 11.910,00",
+      "uf": "MATO GROSSO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-prorroga-selecao-com-89-vagas",
+      "vagas": "89 vagas",
+      "visto_em": "2026-12-31"
+    },
     "9323830427f6e762": {
       "cargos": [
         "Odontólogo",
@@ -21769,6 +22148,26 @@
       "url": "https://www.pciconcursos.com.br/noticias/uepb-pb-abre-selecoes-para-20-vagas-com-salarios-de-ate-4757",
       "vagas": "20 vagas",
       "visto_em": "2026-12-22"
+    },
+    "93551956534d985e": {
+      "cargos": [
+        "Auxiliar de Serviços",
+        "Motorista",
+        "Vigilante",
+        "Auxiliar de expediente",
+        "Auxiliar de Finanças"
+      ],
+      "escolaridade": "Fundamental / Médio",
+      "fonte": "pci",
+      "id_unico": "93551956534d985e",
+      "inscricao_ate": "2027-01-03",
+      "inscricao_texto": "Reaberto até 03/01/2027",
+      "orgao": "Câmara de Picuí",
+      "salario_ate": "R$ 3.900,00",
+      "uf": "PARAÍBA",
+      "url": "https://www.pciconcursos.com.br/noticias/camara-de-picui-pb-reabre-inscricoes-de-concurso-publico-com-sete-vagas",
+      "vagas": "7 vagas",
+      "visto_em": "2026-12-31"
     },
     "936aaae484b60408": {
       "cargos": [
@@ -24277,6 +24676,50 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-mateus-do-maranhao-ma-abre-tres-concursos-publicos-com-diversas-vagas",
       "vagas": "314 vagas",
       "visto_em": "2026-11-16"
+    },
+    "a24faea4afe18bd1": {
+      "cargos": [
+        "Agente Administrativo",
+        "Analista de Controle Interno",
+        "Analista de Tecnologia da Informação",
+        "Assistente Social Educacional Institucional",
+        "Auxiliar de Eletricista",
+        "Bioquímico",
+        "Cozinheira",
+        "Farmacêutico",
+        "Fiscal de Tributos",
+        "Fonoaudiólogo",
+        "Médico Cardiologista",
+        "Médico Ginecologista",
+        "Médico PSF",
+        "Motorista Categoria B",
+        "Motorista Categoria D",
+        "Odontólogo",
+        "Operador de Máquinas Pesadas",
+        "Orientador Educacional",
+        "Professor Classe B, Geografia",
+        "Professor Classe B, História",
+        "Professor Classe B, Matemática",
+        "Professor Classe B, Português",
+        "Professor da Sala AEE",
+        "Professor Polivalente Classe A",
+        "Psicólogo",
+        "Psicólogo Educacional Institucional",
+        "Técnico de Laboratório",
+        "Técnico em Agropecuária",
+        "Vigilante"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "a24faea4afe18bd1",
+      "inscricao_ate": "2027-01-07",
+      "inscricao_texto": "07/01/2027",
+      "orgao": "Prefeitura de Gurjão",
+      "salario_ate": "R$ 6.400,00",
+      "uf": "PARAÍBA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
+      "vagas": "42 vagas",
+      "visto_em": "2026-12-31"
     },
     "a2b02497127ca944": {
       "cargos": [
@@ -26903,6 +27346,29 @@
       "vagas": "37 vagas",
       "visto_em": "2026-10-20"
     },
+    "b90ff7b23bd1f922": {
+      "cargos": [
+        "Analista de Controle Interno",
+        "Arquivista",
+        "Assistente Administrativo",
+        "Assistente em Tecnologia da Informação",
+        "Auxiliar Administrativo",
+        "Assistente de Plenário",
+        "Guarda Legislativo",
+        "Técnico Legislativo"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "b90ff7b23bd1f922",
+      "inscricao_ate": "2027-02-04",
+      "inscricao_texto": "04/01 a 04/02/2027",
+      "orgao": "Câmara de Afonso Bezerra",
+      "salario_ate": "R$ 2.500,00",
+      "uf": "RIO GRANDE DO NORTE",
+      "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-republica-edital-de-concurso-publico-com-11-vagas",
+      "vagas": "11 vagas",
+      "visto_em": "2026-12-31"
+    },
     "b9229c0770968964": {
       "cargos": [
         "Ajudante Geral",
@@ -28410,6 +28876,31 @@
       "vagas": "10 vagas",
       "visto_em": "2026-11-30"
     },
+    "c4ed94af1268fc29": {
+      "cargos": [
+        "Agente Fiscal",
+        "Motorista",
+        "Técnico em Agropecuária",
+        "Técnico em Enfermagem",
+        "Auxiliar de Educação Especial",
+        "Bioquímico",
+        "Enfermeiro",
+        "Engenheiro Agrônomo",
+        "Especialista em Educação Básica: Supervisor Pedagógico",
+        "Professor PI"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "c4ed94af1268fc29",
+      "inscricao_ate": "2027-03-30",
+      "inscricao_texto": "01 a 30/03/2027",
+      "orgao": "Prefeitura de Rio do Prado",
+      "salario_ate": "R$ 2.680,00",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-do-prado-mg-abre-concurso-com-37-vagas-e-cadastro-reserva",
+      "vagas": "37 vagas",
+      "visto_em": "2026-12-31"
+    },
     "c51c5a632375c855": {
       "cargos": [
         "Clínica Médica",
@@ -29858,6 +30349,25 @@
       "vagas": "2317 vagas",
       "visto_em": "2026-11-18"
     },
+    "cf305d9cc79eb515": {
+      "cargos": [
+        "Advogado da União",
+        "Procurador da Fazenda Nacional",
+        "Procurador Federal de 2ª Categoria",
+        "Procurador do Banco Central do Brasil"
+      ],
+      "escolaridade": "Superior",
+      "fonte": "pci",
+      "id_unico": "cf305d9cc79eb515",
+      "inscricao_ate": "2027-06-03",
+      "inscricao_texto": "11/05 a 03/06/2027",
+      "orgao": "AGU - Advocacia-Geral da União",
+      "salario_ate": "R$ 27.264,30",
+      "uf": "DISTRITO FEDERAL",
+      "url": "https://www.pciconcursos.com.br/noticias/agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores",
+      "vagas": "170 vagas",
+      "visto_em": "2026-12-31"
+    },
     "d0074751b23b410e": {
       "cargos": [
         "Auxiliar de Serviços Gerais I (zeladoria)",
@@ -30051,6 +30561,48 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-abre-selecao-para-monitores-de-oficinas",
       "vagas": "4 vagas",
       "visto_em": "2026-12-21"
+    },
+    "d0b5ae7ac79cbebe": {
+      "cargos": [
+        "Assistente Social",
+        "Enfermeiro",
+        "Farmacêutico (A)",
+        "Fisioterapeuta",
+        "Nutricionista",
+        "Professor (AEE)",
+        "Professor de Pedagogia",
+        "Professor de Artes",
+        "Professor de Ciências",
+        "Professor de Educação Física",
+        "Professor de Geografia",
+        "Professor de História",
+        "Professor de Inglês",
+        "Professor de Libras",
+        "Professor de Matemática",
+        "Professor de Português",
+        "Psicólogo",
+        "Psicopedagogo",
+        "Técnico em Saúde Bucal",
+        "Técnico de Enfermagem",
+        "Técnico de Enfermagem Vacinador",
+        "Auxiliar de Classe",
+        "Agente de Portaria",
+        "Cozinheiro",
+        "Auxiliar de Serviços Gerais",
+        "Gari",
+        "Merendeira Escolar"
+      ],
+      "escolaridade": "Fundamental Incompleto / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "d0b5ae7ac79cbebe",
+      "inscricao_ate": "2027-01-14",
+      "inscricao_texto": "04 a 14/01/2027",
+      "orgao": "Prefeitura de Jiquiriçá",
+      "salario_ate": "R$ 2.565,31",
+      "uf": "BAHIA",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jiquirica-ba-abre-selecao-para-27-vagas-e-cadastro-reserva",
+      "vagas": "27 vagas",
+      "visto_em": "2026-12-31"
     },
     "d10ac195da0daeaa": {
       "cargos": [
@@ -32868,6 +33420,22 @@
       "vagas": "277 vagas",
       "visto_em": "2026-10-15"
     },
+    "e32d67bc5998e09d": {
+      "cargos": [
+        "Auxiliar de Cuidados Infantis"
+      ],
+      "escolaridade": "Ensino Médio",
+      "fonte": "pci",
+      "id_unico": "e32d67bc5998e09d",
+      "inscricao_ate": "2027-01-22",
+      "inscricao_texto": "18 a 22/01/2027",
+      "orgao": "Prefeitura de Porto Xavier",
+      "salario_ate": "R$ 1.890,60",
+      "uf": "RIO GRANDE DO SUL",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-xavier-rs-abre-selecao-para-auxiliar-de-cuidados-infantis",
+      "vagas": "Cadastro reserva",
+      "visto_em": "2026-12-31"
+    },
     "e360a978f0195f13": {
       "cargos": [
         "Agente Comunitário de Saúde",
@@ -33045,6 +33613,28 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-barao-de-cotegipe-rs-altera-periodo-de-inscricoes-para-concurso-publico",
       "vagas": "26 vagas",
       "visto_em": "2026-10-15"
+    },
+    "e4bd511b43210d34": {
+      "cargos": [
+        "Auxiliar de Nutrição, Limpeza e Manutenção",
+        "Auxiliar de Sala",
+        "Motorista de Transporte Escolar",
+        "Monitor de Creche",
+        "Nutricionista",
+        "Professor de Inglês",
+        "Professor Pedagogo"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "e4bd511b43210d34",
+      "inscricao_ate": "2027-01-05",
+      "inscricao_texto": "05/01/2027",
+      "orgao": "Prefeitura de Terra Nova do Norte",
+      "salario_ate": "R$ 16.104,50",
+      "uf": "MATO GROSSO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-nova-do-norte-mt-retifica-processo-seletivo-com-38-vagas-e-cadastro-reserva",
+      "vagas": "38 vagas",
+      "visto_em": "2026-12-31"
     },
     "e4d411edbc5d8db2": {
       "cargos": [
@@ -33237,6 +33827,33 @@
       "url": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-processos-seletivos-para-atuacao-no-hemosc-em-florianopolis",
       "vagas": "4 vagas",
       "visto_em": "2026-10-24"
+    },
+    "e59dbcb333f6c852": {
+      "cargos": [
+        "Professor de Educação Básica II, Ciências",
+        "Professor de Educação Básica II, Educação Física",
+        "Professor de Educação Básica II, Geografia",
+        "Professor de Educação Básica II, História",
+        "Professor de Educação Básica II, Inglês",
+        "Professor de Educação Básica II, Língua Portuguesa",
+        "Professor de Educação Básica II, Matemática",
+        "Professor de Educação Básica I, Anos Iniciais",
+        "Professor de Educação Básica I, Educação Infantil",
+        "Professor de Libras",
+        "Auxiliar de Educação Infantil",
+        "Merendeira"
+      ],
+      "escolaridade": "Fundamental / Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "e59dbcb333f6c852",
+      "inscricao_ate": "2027-01-18",
+      "inscricao_texto": "Reaberto até 18/01/2027",
+      "orgao": "Prefeitura de Mucambo",
+      "salario_ate": "R$ 2.565,31",
+      "uf": "CEARÁ",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mucambo-ce-reabre-inscricoes-de-concurso-com-48-vagas-para-a-educacao",
+      "vagas": "48 vagas",
+      "visto_em": "2026-12-31"
     },
     "e5fbcf246e06caab": {
       "cargos": [
@@ -34722,6 +35339,79 @@
       "vagas": "20 vagas",
       "visto_em": "2026-12-04"
     },
+    "ee0df237fdd2638d": {
+      "cargos": [
+        "Analista Fiscal e de Regulação de Serviços Públicos, Ciências Contábeis",
+        "Analista Fiscal e de Regulação de Serviços Públicos, Economia",
+        "Analista Fiscal e de Regulação de Serviços Públicos, Engenharia Ambiental, Sanitária e Hídrica",
+        "Analista Fiscal e de Regulação de Serviços Públicos, Engenharia Elétrica, de Energia, Mecânica, Química e de Petróleo e Gás",
+        "Analista Fiscal e de Regulação de Serviços Públicos, Estatística e Engenharia de Dados",
+        "Gestor de Regulação de Serviços Públicos, Gestão e Regulação de Serviços Públicos",
+        "Analista Fiscal e de Regulação de Serviços Públicos, Ciência da Computação",
+        "Analista Fiscal e de Regulação de Serviços Públicos, Direito",
+        "Analista Fiscal e de Regulação de Serviços Públicos, Engenharia de Concessões Hidroviárias e Aeroviárias",
+        "Analista Fiscal e de Regulação de Serviços Públicos, Engenharia de Concessões Rodoviárias",
+        "Gestor de Regulação de Serviços Públicos, Administração Pública e Gestão Pública",
+        "Gestor de Regulação de Serviços Públicos, Ciências Contábeis",
+        "Técnico Ambiental",
+        "Analista Ambiental, Administração e Contabilidade",
+        "Analista Ambiental, Agronomia, Engenharia Agronômica e Engenharia Florestal",
+        "Analista Ambiental, Biologia",
+        "Analista Ambiental, Biologia, Ciências Biológicas e Engenharia Ambiental",
+        "Analista Ambiental, Biologia, Ciências Biológicas e Engenharia Florestal",
+        "Analista Ambiental, Direito",
+        "Analista Ambiental, Engenharia, Geologia e de Minas",
+        "Analista Ambiental, Engenharia Ambiental",
+        "Analista Ambiental, Engenharia Florestal",
+        "Analista Ambiental, Engenharia Geológica, Geologia e Engenharia Ambiental",
+        "Analista Ambiental, Engenharia Geológica, Geologia, Engenharia de Minas e Engenharia Civil",
+        "Analista Ambiental, Engenharia Geológica, Geologia, Engenharia de Minas e Engenharia Florestal",
+        "Analista Ambiental, Gestão Pública",
+        "Analista Ambiental, Administração, Gestão Pública e Direito",
+        "Analista Ambiental, Administração, Gestão Pública, Contabilidade e Economia",
+        "Analista Ambiental, Ciências Biológicas e Engenharia de Pesca",
+        "Analista Ambiental, Ciências Biológicas e Engenharia Florestal",
+        "Analista Ambiental, Ciências Biológicas e Medicina Veterinária",
+        "Analista Ambiental, Ciências Biológicas, Agrárias e Geociências",
+        "Analista Ambiental, Ciências Biológicas, Ciências Agrárias e Engenharia Florestal",
+        "Analista Ambiental, Ciências Biológicas, Geografia e Engenharia Ambiental",
+        "Analista Ambiental, Ciências Contábeis",
+        "Analista Ambiental, Ciências Sociais",
+        "Analista Ambiental, Engenharia de Agrimensura e Cartográfica",
+        "Analista Ambiental, Engenharia Ambiental e Geografia",
+        "Analista Ambiental, Engenharia Civil",
+        "Analista Ambiental, Geografia",
+        "Analista Ambiental, Medicina Veterinária",
+        "Analista Ambiental, Administração e Gestão Pública",
+        "Analista Ambiental, Ciências Contábeis e Econômicas",
+        "Analista Ambiental, Engenharia Ambiental, Civil e Hídrica",
+        "Analista Ambiental, Meteorologia",
+        "Gestor Ambiental, Agronomia",
+        "Gestor Ambiental, Biologia",
+        "Gestor Ambiental, Contabilidade, Administração e Gestão Pública",
+        "Gestor Ambiental, Direito",
+        "Gestor Ambiental, Engenharia Ambiental, Sanitarista e Civil",
+        "Gestor Ambiental, Engenharia Ambiental, Sanitarista, Civil e Química",
+        "Gestor Ambiental, Engenharia Ambiental",
+        "Gestor Ambiental, Engenharia Civil",
+        "Gestor Ambiental, Engenharia de Minas e Geologia",
+        "Gestor Ambiental, Engenharia Florestal",
+        "Gestor Ambiental, Geografia, Cartografia e Geoprocessamento",
+        "Gestor Ambiental, Tecnologia da Informação",
+        "Gestor Ambiental, Veterinária"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "ee0df237fdd2638d",
+      "inscricao_ate": "2027-03-30",
+      "inscricao_texto": "01 a 30/03/2027",
+      "orgao": "SEMAD, ARSAE, ARTEMIG, FEAM, IEF e IGAM - Órgãos estaduais de meio ambiente e regulação",
+      "salario_ate": "R$ 4.551,10",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas",
+      "vagas": "307 vagas",
+      "visto_em": "2026-12-31"
+    },
     "ee5a75ad81021572": {
       "cargos": [
         "Auxiliar Administrativo",
@@ -35258,6 +35948,32 @@
       "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-belmonte-sc-abre-concurso-e-processo-seletivo-com-salarios-de-ate-5937",
       "vagas": "3 vagas",
       "visto_em": "2026-12-03"
+    },
+    "f12d3b410081b577": {
+      "cargos": [
+        "Professor PEB I, Educação Infantil",
+        "Professor PEB I, 1º ao 5º ano",
+        "Supervisor Educacional",
+        "Monitor de Aprendizagem",
+        "Monitor de Apoio",
+        "Assistente Técnico Educacional",
+        "Serviçal, Cantineira",
+        "Serviçal, Ajudante de Cozinha",
+        "Serviçal, Serviços Gerais",
+        "Motorista de Transporte Escolar",
+        "Monitor de Transporte Escolar"
+      ],
+      "escolaridade": "Fundamental Incompleto / Médio / Magistério / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "f12d3b410081b577",
+      "inscricao_ate": "2027-01-19",
+      "inscricao_texto": "11 a 19/01/2027",
+      "orgao": "Secretaria Municipal de Educação de Jaíba",
+      "salario_ate": null,
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaiba-mg-abre-204-vagas-em-novo-processo-seletivo-para-a-educacao",
+      "vagas": "204 vagas",
+      "visto_em": "2026-12-31"
     },
     "f14e0e97d2d4b593": {
       "cargos": [
@@ -37572,6 +38288,6 @@
       "visto_em": "2026-12-21"
     }
   },
-  "total": 1117,
+  "total": 1139,
   "versao": 1
 }
