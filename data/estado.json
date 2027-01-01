@@ -11314,6 +11314,27 @@
       "vagas": "12 vagas",
       "visto_em": "2026-10-24"
     },
+    "4dd935913e100287": {
+      "cargos": [
+        "Analista de Comunicação Social",
+        "Analista de Sistemas",
+        "Analista Legislativo",
+        "Assistente Administrativo",
+        "Assistente de Controle Interno",
+        "Auxiliar de Serviços Gerais"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "4dd935913e100287",
+      "inscricao_ate": "2027-02-22",
+      "inscricao_texto": "Reabertura de 01 a 22/02/2027",
+      "orgao": "Câmara de Pires do Rio",
+      "salario_ate": "R$ 6.523,44",
+      "uf": "GOIÁS",
+      "url": "https://www.pciconcursos.com.br/noticias/camara-de-pires-do-rio-go-reabre-inscricoes-de-concurso-publico-com-12-vagas",
+      "vagas": "12 vagas",
+      "visto_em": "2027-01-01"
+    },
     "4de9fa66c4730971": {
       "cargos": [
         "Agente de Limpeza Urbana, Obras e Serviços Gerais",
@@ -17539,6 +17560,26 @@
       "vagas": "140 vagas",
       "visto_em": "2026-10-22"
     },
+    "755761179ed06338": {
+      "cargos": [
+        "Assistente Social",
+        "Psicólogo",
+        "Pedagogo SUAS",
+        "Orientador Social",
+        "Entrevistador Social do Cadastro Único"
+      ],
+      "escolaridade": "Médio / Superior",
+      "fonte": "pci",
+      "id_unico": "755761179ed06338",
+      "inscricao_ate": "2027-01-18",
+      "inscricao_texto": "08 a 18/01/2027",
+      "orgao": "Prefeitura de Rondonópolis",
+      "salario_ate": "R$ 5.787,50",
+      "uf": "MATO GROSSO",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rondonopolis-mt-abre-66-vagas-para-a-area-de-assistencia-social",
+      "vagas": "66 vagas",
+      "visto_em": "2027-01-01"
+    },
     "7560931a3d24663a": {
       "cargos": [
         "Auxiliar de Serviços Gerais",
@@ -21660,6 +21701,28 @@
       "url": "https://www.pciconcursos.com.br/noticias/cimme-mg-abre-processo-seletivo-com-salarios-de-ate-3749",
       "vagas": "11 vagas",
       "visto_em": "2026-10-15"
+    },
+    "91d28dd746096599": {
+      "cargos": [
+        "Fiscal Ambiental",
+        "Fiscal de Obras",
+        "Fiscal de Posturas",
+        "Técnico de Segurança do Trabalho",
+        "Analista Ambiental",
+        "Arquiteto",
+        "Contador"
+      ],
+      "escolaridade": "Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "91d28dd746096599",
+      "inscricao_ate": "2027-05-06",
+      "inscricao_texto": "07/04 a 06/05/2027",
+      "orgao": "Prefeitura de Pedro Leopoldo",
+      "salario_ate": "R$ 4730,75",
+      "uf": "MINAS GERAIS",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedro-leopoldo-mg-abre-concurso-publico-para-niveis-medio-e-superior",
+      "vagas": "10 vagas",
+      "visto_em": "2027-01-01"
     },
     "91f6bd5e591cd2e4": {
       "cargos": [
@@ -26328,6 +26391,26 @@
       "url": "https://www.pciconcursos.com.br/noticias/epamig-mg-abre-concurso-publico-com-257-vagas-e-formacao-de-cadastro-reserva",
       "vagas": "257 vagas",
       "visto_em": "2026-12-30"
+    },
+    "b21c6725c6aff9dc": {
+      "cargos": [
+        "Agente de Contratação, na Câmara de Vereadores",
+        "Assistente Social Educacional",
+        "Auditor de Controle Interno",
+        "Auxiliar de Educação",
+        "Psicólogo Educacional"
+      ],
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "fonte": "pci",
+      "id_unico": "b21c6725c6aff9dc",
+      "inscricao_ate": "2027-01-07",
+      "inscricao_texto": "07/01/2027",
+      "orgao": "Prefeitura de Vera Cruz e Câmara de Vereadores",
+      "salario_ate": "R$ 8.487,00",
+      "uf": "RIO GRANDE DO SUL",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-retificam-concurso-com-30-vagas-e-salarios-de-ate-8487",
+      "vagas": "30 vagas",
+      "visto_em": "2027-01-01"
     },
     "b29aee9eb1800afa": {
       "cargos": [
@@ -38288,6 +38371,6 @@
       "visto_em": "2026-12-21"
     }
   },
-  "total": 1139,
+  "total": 1143,
   "versao": 1
 }
